@@ -1,0 +1,996 @@
+,notation,prefLabel@de,altLabel@de,broader
+0,B51DAF,Material,Objektmaterial,GD172G
+1,B5DD1A,Metall,Metalle,B51DAF
+2,F7D3DB,reines Metall,Reinmetall,B5DD1A
+3,FGA46A,Edelmetall,Edelmetalle,F7D3DB
+4,FD5149,Gold,,FGA46A
+5,F135A8,Silber,,FGA46A
+6,BBF566,Unedelmetall,unedles Metall| unedle Metalle,F7D3DB
+7,F71C6B,Eisen,Fe,BBF566
+8,GB5BGF,Buntmetall,,BBF566
+9,B28FA6,Kupfer,Cu|reines Kupfer,GB5BGF
+10,G992B6,Blei,,GB5BGF
+11,G8AG1C,Zink,,GB5BGF
+12,G78BD6,Zinn,,GB5BGF
+13,F9GB13,Metalllegierung,Legierung,B5DD1A
+14,G4AG5C,Edelmetalllegierung,,F9GB13
+15,DC5B2B,Goldlegierung,Goldlegierungen,G4AG5C
+16,AD789F,Silberlegierung,Silberlegierungen,G4AG5C
+17,F9F6DG,Elektrum,Elektron,G4AG5C
+18,FAG415,Unedelmetallegierung,,F9GB13
+19,BC75G1,Eisenlegierung,,FAG415
+20,A82D86,Buntmetalllegierung,,FAG415
+21,FGB415,Kupferlegierung,Kupferlegierungen,A82D86
+22,BF7D14,Bronze,Bronzen,FGB415
+23,C1DGG5,Arsenbronze,,BF7D14
+24,A6D8BF,Zinnbronze,,BF7D14
+25,DG663G,Bleibronze,,BF7D14
+26,A8B271,Messing,,FGB415
+27,B93G16,Tombak,,FGB415
+28,F387GB,Bleilegierung,,A82D86
+29,G6A358,Zinnlegierung,,A82D86
+30,F15DFD,Zinklegierung,,A82D86
+31,CD3341,organisches Material,Organik| biologisches Material,B51DAF
+32,F2A45F,Materialien tierischen Ursprungs,,CD3341
+33,BA652F,Kollagenhaltiges Material,,F2A45F
+34,FCF757,Tierhaut,,BA652F
+35,D73F9B,Leder,,FCF757
+36,B9C731,Pergament,,FCF757
+37,A82C8C,Rohhaut,,FCF757
+38,GG2137,Tierfell,Fell,BA652F
+39,AB4988,Fasern tierischen Ursprungs,Tierfaser| tierische Faser,F2A45F
+40,G899F5,Haar,,AB4988
+41,AA992C,Menschenhaar,menschliches Haar,G899F5
+42,F8DFCG,Tierhaar,tierisches Haar|Fell,G899F5
+43,DF96G1,Wolle,,F8DFCG
+44,CG49C6,Alpakawolle,Alpaka,F8DFCG
+45,AA47GG,Mohairwolle,Mohair,F8DFCG
+46,B576DA,Kaschmirwolle,Kaschmir,F8DFCG
+47,A9AC1A,Kaninchenhaar,Kaninchen,F8DFCG
+48,BG71D3,Schweineborsten,,F8DFCG
+49,D51GAA,Ziegenhaar,,F8DFCG
+50,G43GG2,Pferdehaar,Rosshaar,F8DFCG
+51,G593G4,Wildschweinborsten,,F8DFCG
+52,F6F797,Seide,,AB4988
+53,G16647,Tussahseide,,F6F797
+54,G21F5B,Muschelseide,,F6F797
+55,B6443F,Feder,,AB4988
+56,F3G8D1,Materialien pflanzlichen Ursprungs,,CD3341
+57,G465BG,Samen,,F3G8D1
+58,DD9C25,pflanzliche Fasern,Pflanzenfasern,F3G8D1
+59,BC685F,Flachs,,DD9C25
+60,GB5A92,Leinen,,BC685F
+61,A2159C,Bast,Rindenbast,DD9C25
+62,A5G856,Baumwolle,Baumwollfaser,DD9C25
+63,C3AF5A,Hanf,,DD9C25
+64,G8533D,Kapok,,DD9C25
+65,AG4634,Jute,,DD9C25
+66,GFDB57,Stroh,,DD9C25
+67,D53ADA,Papyrus,,DD9C25
+68,C2FCA7,Rinde,,F3G8D1
+69,A9A858,Holz,,F3G8D1
+70,C47769,rezentes Holz,,A9A858
+71,C947B5,archäologisches Holz,Nassholz,A9A858
+72,DFG875,[Holzart],,A9A858
+73,FC3FD6,Nadelholz,,DFG875
+74,G356D5,Eibenholz,Taxus baccata,FC3FD6
+75,G2944B,Fichtenholz,Picea abies,FC3FD6
+76,A73FD7,Kiefernholz,Pinus silvestris,FC3FD6
+77,F5GA47,Lärchenholz,Larix decidua,FC3FD6
+78,FCA7DA,Tannenholz,Abies alba,FC3FD6
+79,B7DD6B,Laubholz,,DFG875
+80,D39191,ringporiges Laubholz,,B7DD6B
+81,FG3BCD,Eichenholz,Quercus species,D39191
+82,DBG8AD,Eschenholz,Fraxinus excelsior,D39191
+83,G2C131,Ulmenholz,Ulmus campestris,D39191
+84,DAA3F9,zerstreutporiges Laubholz,,B7DD6B
+85,CAD229,Ahornholz,Acer campestre,DAA3F9
+86,BGG879,Birkenholz,Betula species,DAA3F9
+87,B93452,Buchenholz,Fagus sylvatica,DAA3F9
+88,FA1B26,Buchsbaumholz,Buxus sempervirens,DAA3F9
+89,F1BD88,Erlenholz,Alnus glutinosa,DAA3F9
+90,GAG81G,Haselholz,Corylus avellana,DAA3F9
+91,B44F39,Lindenholz,Tilia species,DAA3F9
+92,ABBFB5,Obstholz,Prunus species,DAA3F9
+93,B5C86F,Pappelholz,Populus species,DAA3F9
+94,GG1CG9,Weidenholz,Salix species,DAA3F9
+95,G76A78,Kaustobiolith,,CD3341
+96,AAG733,Sapropelit,,G76A78
+97,A5B5B2,Gagat,Jet,G76A78
+98,D467F2,Pech,,G76A78
+99,A4A374,Kohle,,G76A78
+100,GB6DF3,silikatisches Material,mineralisches Materialien| Silikat,B51DAF
+101,A11ACA,Keramik,,GB6DF3
+102,FC776B,Grobkeramik,,A11ACA
+103,DG279C,Feinkeramik,,A11ACA
+104,CB19D3,Irdenware,,DG279C
+105,CG154B,Steingut,,DG279C
+106,A38966,Steinzeug,,DG279C
+107,CF41GC,Porzellan,,DG279C
+108,DA2D73,Glas,,GB6DF3
+109,F1BA31,Biomineral,,GB6DF3
+110,B626A3,Bein,Knochen,F1BA31
+111,BBC26F,Horn,,F1BA31
+112,B69F1G,Schildpatt,,F1BA31
+113,B2F655,Geweih,,F1BA31
+114,B77128,Koralle,,F1BA31
+115,A3D91B,Muschel,Muschelschale,F1BA31
+116,AG8F3A,Perlmutt,,F1BA31
+117,F9D2A8,Perle,,F1BA31
+118,B41GC3,Süßwasserperle,,F9D2A8
+119,FB8DCB,Salzwasserperle,,F9D2A8
+120,B69747,Schnecke,Schneckenhaus,F1BA31
+121,B59296,Zahn,,F1BA31
+122,AG55BC,Elfenbein,,B626A3
+123,G56716,fossiles Elfenbein ,historisches Elfenbein,AG55BC
+124,FF744D,modernes Elfenbein,frisches Elfenbein,AG55BC
+125,DGC848,Menschenzahn,,B59296
+126,C12BC3,Tierzahn,,B59296
+127,B8B69D,Bernstein,,F1BA31
+128,BGC9F3,Mineral,,GB6DF3
+129,C84834,Quarz,,BGC9F3
+130,A2C56B,Amethyst,,C84834
+131,C81F4D,Calcedon,Calzedon|Chalcedon,C84834
+132,B97F4A,Achat,,C81F4D
+133,C5322D,Jaspis,,C81F4D
+134,BBA96A,Karneol,,C81F4D
+135,B9A8BF,Bergkristall,,C84834
+136,AD3B58,Korund,,BGC9F3
+137,D75514,Rubin,,AD3B58
+138,BC5A3C,Saphir,,AD3B58
+139,F75BDB,Beryll,,BGC9F3
+140,A72G88,Smaragd,,F75BDB
+141,F43643,Aquamarin,,F75BDB
+142,G98D28,Morganit,,F75BDB
+143,FD27A8,Fluorit,Flussspat,BGC9F3
+144,CGGB4G,Feldspat,,BGC9F3
+145,F68381,Jadeit,Chloromelanit| Jade,BGC9F3
+146,FA5484,Amphibol,,BGC9F3
+147,A43C59,Hornblende,,FA5484
+148,D8B5C3,Gips (Mineral),Selenite,BGC9F3
+149,D1GC4D,Alabaster,,D8B5C3
+150,B452DG,Malachit,,BGC9F3
+151,D1788D,Dolomit (Mineral),,BGC9F3
+152,D74F9D,Granat,,BGC9F3
+153,B3BCB6,Almandin,,D74F9D
+154,A42FG3,Lapislazuli,,BGC9F3
+155,F9GC9A,Tonminerale,,BGC9F3
+156,CA53A2,Kaolinit ,,F9GC9A
+157,D71467,Illit,,F9GC9A
+158,D866AD,Gestein,Stein,GB6DF3
+159,DF7826,Magmatit,magmatisches Gestein| Erstarrungsgestein,D866AD
+160,B14489,Tuff,,DF7826
+161,F646B4,Granit,,DF7826
+162,CDB814,Diorit,,DF7826
+163,D9B246,Basalt,,DF7826
+164,B12CB4,Gesteinsglas,,DF7826
+165,B21C51,Obsidian,,B12CB4
+166,CCBB4G,Perlit,Perlstein,B12CB4
+167,D51GA5,Bimsstein,,B12CB4
+168,C7BG27,Schlacke,,B12CB4
+169,C7F346,Sedimentgestein,Sedimentit| sedimentäres Gestein,D866AD
+170,F2B8B7,Feuerstein,Flint,C7F346
+171,DD91F6,Sandstein,,C7F346
+172,DB13B8,Tonstein,,C7F346
+173,G636F1,Schieferton,Schiefer,C7F346
+174,CB4C3C,Kalksinter,,C7F346
+175,B8224D,Kalkstein,,C7F346
+176,GGCA4G,Dolomit (Gestein),,C7F346
+177,GG4BF9,Bentonit,,C7F346
+178,ACD56G,eisenreiches Sedimentit,Eisenerz|Eisenformation,C7F346
+179,G734B3,Gips (Gestein),Gipsstein,C7F346
+180,ABB166,Metamorphit,metamorphoses Gestein,D866AD
+181,F85G77,Amphibolit,Hornblendegestein,ABB166
+182,G63684,Serpentinit,,ABB166
+183,BAB939,Marmor,,ABB166
+184,D6959D,Quarzit,,ABB166
+185,DF1279,Speckstein,Steatit,ABB166
+186,C4BCF8,Zustandserfassung,Zustandserhebung,top
+187,D9G51G,Erhaltungszustand,Zustand| Ist-Zustand,C4BCF8
+188,A4G52F,Einlieferungszustand,Vorzustand,D9G51G
+189,C2488A,Endzustand,Abschlusszustand,D9G51G
+190,DBC278,Bisherige Lagerung,bisherige Umgebungsbedingungen,C4BCF8
+191,C7C3B7,Grabungsfrischer Fund,Frischfund,DBC278
+192,FC3322,Ausstellungsentnahme,,DBC278
+193,GC6983,Rückgabe aus Leihverkehr,,DBC278
+194,F52262,Depotlagerung,,DBC278
+195,A8ABBA,klimatisierte Lagerung,,DBC278
+196,C948F2,Gefrierschrank ,,A8ABBA
+197,D21459,Kühlschrank,,A8ABBA
+198,C2241C,Klimaraum,Klimakammer,A8ABBA
+199,A2BB42,klimatisierte Individualverpackung,Klimakiste| Klimabox,A8ABBA
+200,G79CA9,unklimatisierte Lagerung,,DBC278
+201,CA1BC5,Objektuntersuchung,,C4BCF8
+202,BC5B57,[Untersuchungsergebnisse],Diagnose,CA1BC5
+203,GD172G,Materialbestimmung,,BC5B57
+204,D6BCC2,Technologische Auswertung,,BC5B57
+205,F8F594,Herstellungstechnik,Produktionstechnik,D6BCC2
+206,A15F83,Fügetechnik,Verbindungstechnik,F8F594
+207,G6GG4C,gelötet,Lötung,A15F83
+208,G3GB79,hartgelötet,Hartlötung,G6GG4C
+209,B7A13A,weichgelötet,Weichlötung,G6GG4C
+210,BABA94,geschweißt,Schweißung|Verschweißung| verschweißt,A15F83
+211,DA7G45,angegossen,Anguss,A15F83
+212,C388AA,Überfangguss,,DA7G45
+213,AC92GG,Millefiori,,A15F83
+214,FB76BC,geklebt,Klebung (Herstellungstechnik)| verklebt,A15F83
+215,F988F4,gekittet,Kittung|verkittet,A15F83
+216,G887B8,genietet,vernietet| Vernietung| Nietung,A15F83
+217,C5FAFF,verstiftet,Verstiftung,A15F83
+218,B5D998,verschraubt,geschraubt| Schrauben| Verschrauben,A15F83
+219,A6CD9G,gefalzt,Falzung,A15F83
+220,AFFB47,gebördelt,Bördelung| Bördeln| umgelegt| Umlegen,A15F83
+221,FC7874,gesteckt,Steckung,A15F83
+222,B61CC6,geklammert,verklammert|Klammerung,A15F83
+223,G4B128,geklemmt,verklemmt|Klemmung,A15F83
+224,F93B74,laminiert,Laminierung (Herstellung),A15F83
+225,A2B2CD,gedübelt,Dübelung|verdübelt,A15F83
+226,BD18A1,genagelt,Nagelung,A15F83
+227,ABAD42,gezapft,Zapfung| verzapft,A15F83
+228,D6DFDB,geflochten,Flechtung| verflochten| Flechten,A15F83
+229,D9G8B5,verdrillt,Verdrillen,A15F83
+230,G859A7,gesponnen,Spinnen,A15F83
+231,D9165B,verzwirnt,,A15F83
+232,CAF8AF,gewebt,Webung| verwebt| Weben,A15F83
+233,CF39DD,Leinwandbindung,Taftbindung| Tuchbindung,CAF8AF
+234,FB7AB6,Kompositbindung,zusammengesetzte Bindung| abgeleitete Bindung ,CAF8AF
+235,DD149D,Köperbindung,,CAF8AF
+236,G49676,Ripsbindung,Rips| Reps| Cannelébindung,CAF8AF
+237,FF5836,Atlasbindung,Satinbindung,CAF8AF
+238,B2CC48,gefilzt,Filzung,A15F83
+239,D1CA6B,geknotet,Knotung| verknotet| Verknoten,A15F83
+240,C79172,geknüpft,Knüpfen,D1CA6B
+241,D96833,gestrickt,Stricken,A15F83
+242,B24ADG,gehäkelt,Häkelung| Häkeln,A15F83
+243,C26D24,genäht,vernäht| Nähen,A15F83
+244,AGG387,formgebende Technik,Formung| Formgebungstechnik,F8F594
+245,BA1BB6,gemeißelt,Meißelung| Meißeln,AGG387
+246,BC92AG,gesägt,Sägung|Sägen,AGG387
+247,AC319F,gebohrt,Bohrung| Bohren,AGG387
+248,C3FGBG,gefeilt,Feilung| Feilen,AGG387
+249,G56825,gefräst,Fräsen| Fräsung,AGG387
+250,B4AFF6,durchgeschlagen,,AGG387
+251,D642BC,geschabt,Schabung|Schaben,AGG387
+252,G7497F,geschliffen [Formgebung],Schliff| Schleifen,AGG387
+253,ADB89D,gespalten,Spaltung| Spalten,AGG387
+254,D44BAD,gedreht,Drehen,AGG387
+255,BA73A2,gegossen,Guss,AGG387
+256,CAB27G,Kokillen-Guss,verdeckter Herdguss,BA73A2
+257,B9741A,Schalenguss,,BA73A2
+258,BGC8F3,Guss in verlorener Form,,BA73A2
+259,D51358,Ossa-Sepia Guss,,BGC8F3
+260,BBA1C7,Sandguss,,BGC8F3
+261,CA4B11,Wachsausschmelzverfahren,,BGC8F3
+262,D75A3A,gebogen,Biegen,AGG387
+263,B64825,geschmiedet,Schmieden,AGG387
+264,D18BBG,getrieben,Treiben,AGG387
+265,D74CG7,aufgezogen,Aufziehen,D18BBG
+266,A26FD8,aufgetieft,Auftiefen|Tiefen,D18BBG
+267,A8C667,geprägt,Prägen| Prägung,AGG387
+268,ACG977,gepresst,Pressen| Pressung,AGG387
+269,F6543A,gedrückt,Drücken,AGG387
+270,G45985,gezogen,Ziehen,AGG387
+271,A8B581,gedengelt,Dengeln,AGG387
+272,F1751B,geblasen,,AGG387
+273,C16778,geschmolzen,Schmelzung,AGG387
+274,ACA175,gewickelt,Wickelung,AGG387
+275,B4FD9B,gerollt,Rollung,AGG387
+276,D6CAG4,Strip-twisting,,B4FD9B
+277,BG73GA,Block-twisting,,B4FD9B
+278,C5F279,modelliert,geformt,AGG387
+279,FGF4G9,scheibengedreht,Scheibendrehen,AGG387
+280,D92DAG,handaufgebaut,Handaufbau,AGG387
+281,AA5F82,Wulsttechnik,,D92DAG
+282,G6FB44,Plattentechnik,,D92DAG
+283,B28G12,nachgedreht,überdreht,AGG387
+284,FFC35B,gedrechselt,,AGG387
+285,G29AD2,geglättet,Glättung (formgebende Technik),AGG387
+286,C61723,geschnitzt (formgebende Technik),Schnitzen (formgebende Technik),AGG387
+287,F94C34,geraspelt,,AGG387
+288,F22BD7,gehobelt,,AGG387
+289,B437A9,gebeilt,,AGG387
+290,C1A32C,geschnitten,,AGG387
+291,B1B854,gespitzt,,AGG387
+292,BAB7B3,gezahnt,,AGG387
+293,BGFD79,gebrannt,Brand,AGG387
+294,C3D36A,reduzierender Brand,,BGFD79
+295,DD6G2G,oxidierender Brand,,BGFD79
+296,F2244D,Verzierungstechnik,Dekor| Veredelungstechnik,D6BCC2
+297,B14C4A,emailliert,Email| Emaillierung,F2244D
+298,CG8188,Zellenemail,,B14C4A
+299,G1A3FB,Stegemail,Filigranemail,B14C4A
+300,DA226G,Grubenemail,,B14C4A
+301,FB5C1F,Fensteremail,,B14C4A
+302,G53328,Körperemail,,B14C4A
+303,D27B9A,Emailmalerei,,B14C4A
+304,A2FA1B,nielliert,Niellierung| Einschmelzverfahren,F2244D
+305,BA8198,Intarsieneinlage,,F2244D
+306,BGC695,tauschiert,Tauschierung,BA8198
+307,DF7759,graviert,Gravur| Gravierung,F2244D
+308,FD6617,punziert,Punzierung,F2244D
+309,B9835A,geätzt,Ätzung,F2244D
+310,FFFCB7,durchbrochen (Verzierungstechnik),Durchbruch (Verzierungstechnik),F2244D
+311,BF6D19,gestempelt,Stempelung,F2244D
+312,A5C668,ziseliert,Ziselierung,F2244D
+313,C9C527,granuliert,Granulation,F2244D
+314,BF3639,filigranverziert,Filigranverzierung| Filigran,F2244D
+315,F396G6,bemalt,Bemalung,F2244D
+316,A21993,kaltbemalt,Kaltbemalung| kalte Bemalung,F396G6
+317,B225DC,hintermalt,Hintermalung,F396G6
+318,A19F86,Schlickermalerei,Engobenmalerei| Tonschlickermalerei,F396G6
+319,GB8544,lackiert,Lackierung,F396G6
+320,G56866,engobiert,Engobe,F2244D
+321,F2AG55,glasiert,Glasur,F2244D
+322,CG1531,Unterglasurdekor,,F2AG55
+323,D691FG,Aufglasurdekor,,F2AG55
+324,D1F5D3,gefasst,Fassung| Farbfassung,F2244D
+325,DA2GD2,aufgefädelt,Auffädelung,F2244D
+326,CC63FA,plattiert,Plattierung,F2244D
+327,GC2F6A,vergoldet,Vergoldung,F2244D
+328,GC8DCD,Feuervergoldung,,GC2F6A
+329,GFCC9F,Diffusionsvergoldung,,GC2F6A
+330,G16D2G,Anreibevergoldung,,GC2F6A
+331,F3684F,Abreichungsvergoldung,Gelbsieden,GC2F6A
+332,GG6A8B,Blattvergoldung,Folienvergoldung,GC2F6A
+333,DF986A,Ölvergoldung,,GG6A8B
+334,GBACB4,Polimentvergoldung,,GG6A8B
+335,C8G54A,verzinnt,Verzinnung,F2244D
+336,D248A4,versilbert,Versilberung,F2244D
+337,B47572,Blattversilberung,Folienversilberung,D248A4
+338,C24FFA,Ölversilberung,,B47572
+339,AB9FB9,Polimentversilberung,,B47572
+340,FDB79A,Weißsieden,Abreichungsversilberung,D248A4
+341,BBF51F,Feuerversilberung,,D248A4
+342,ACG517,Diffusionsversilberung,,D248A4
+343,AF49C1,patiniert,Paninierung,F2244D
+344,D4B599,gebläut,Bläuung,F2244D
+345,B2B9C8,brüniert,,F2244D
+346,G2FA26,überzogen,Überzug,F2244D
+347,D1636C,tordiert,Tordierung,F2244D
+348,CB58C2,damasziert,Damaszierung,F2244D
+349,G6841G,geschliffen (Verzierungstechnik),beschliffen| eingeschliffen,F2244D
+350,FBF2A3,poliert,Politur,F2244D
+351,F4BD7F,graphiert,,F2244D
+352,FC926G,gesandet,,F2244D
+353,A7D71D,aufgeraut,,F2244D
+354,B5A14G,eingeritzt,Ritzung (Verzierungstechnik),F2244D
+355,C61955,Kerbschnittdekor,,F2244D
+356,GD11CD,geschnitzt (Verzierungstechnik),Schnitzung,F2244D
+357,A41BGB,eingedrückt,Eindrückung,F2244D
+358,F56B83,Linienbanddekor,,A41BGB
+359,C27GA2,Schnurabdruckdekor,,A41BGB
+360,A6FA7G,inkrustiert,,F2244D
+361,G2FC47,appliziert,Applikation,F2244D
+362,DCF2A5,gepicht,,F2244D
+363,F7F934,profiliert,,F2244D
+364,G5D8C5,broschiert,,F2244D
+365,G7F25F,bestickt,Stickerei| Sticken,F2244D
+366,G73958,gefärbt,Färbung,F2244D
+367,C3648A,[Technologische Spuren],Spurformen| Hinweise auf Techniken| technologische Beobachtungen,D6BCC2
+368,C78A4B,Vertiefung,,C3648A
+369,F22388,Rille,Riefe,C78A4B
+370,BA8FG7,Rinne,,C78A4B
+371,FGB641,Ritzung,Ritze,C78A4B
+372,G87689,Kerbung,Kerbe,C78A4B
+373,CD952B,Eindellung,Delle,C78A4B
+374,D8F8A8,Grübchen,,C78A4B
+375,F37PBQ,Punktierung,,C78A4B
+376,G2F2B9,Erhebung,Überstand,C3648A
+377,B5A1F8,Grat,,G2F2B9
+378,G69771,Gussnaht,,G2F2B9
+379,G77A45,Aufwurf,,G2F2B9
+380,D45G89,Materialüberstand,,G2F2B9
+381,FG3A77,texturierte Oberfläche,,C3648A
+382,AF712C,Rillenmuster,,FG3A77
+383,CGCD82,Hammerschlagstruktur,Hammerschlag,FG3A77
+384,G7ADCC,Kreuzschraffur (technologische Spur),,FG3A77
+385,A4A5F1,Parallele Linien (technologische Spur),,FG3A77
+386,D9131A,Schleifspuren,,FG3A77
+387,AG9BG5,Feilspuren,,FG3A77
+388,BF7FDB,Glättung (technologische Spur),,C3648A
+389,C89AC8,Politurzone,polierte Fläche,BF7FDB
+390,G51749,Glanzstelle,,BF7FDB
+391,C941GD,Reibglanz,,G51749
+392,FF775D,Durchbruch (technologische Spur),,C3648A
+393,C911B8,Lochung ,Durchlochung| Loch,FF775D
+394,DCFD22,Bohrloch,,FF775D
+395,FF9G5D,Nähloch,,FF775D
+396,D682B2,Nietloch,,FF775D
+397,AA6D96,Aussparung,,FF775D
+398,AAD864,Schnittkante,,FF775D
+399,CD1GA3,Materialanhaftung (technologische Spur),,C3648A
+400,G89562,Brennrückstände (technologische Spur),,CD1GA3
+401,CFDD8G,Ruß,,G89562
+402,B637A1,metallischer Rückstand,,CD1GA3
+403,A3CFA1,organischer Rückstand,,CD1GA3
+404,C7944F,Harz,,A3CFA1
+405,FFB317,Sinter,,CD1GA3
+406,F964CG,Schadenssursache,Abbaufaktor|schädlicher Einfluss,BC5B57
+407,GCCD95,Schadstoffe,,F964CG
+408,AA819F,lichtinduzierter Schaden,Lichtschaden,F964CG
+409,A379F4,materialbedingter Schaden,,F964CG
+410,F968G3,Bodenlagerungsschaden,,F964CG
+411,GBDG4D,Bergungsschaden,,F964CG
+412,DD3A3D,Transportschaden,,F964CG
+413,FB7C46,Lagerungsschaden,,F964CG
+414,G1GA5F,Biologischer Befall,Biologische Zerstörung,F964CG
+415,C473B4,,,F964CG
+416,GGD66G,Wasserschaden,Überschwemmung|Wassereinbruch,F964CG
+417,D171FF,Feuerschaden,Brandschaden,F964CG
+418,B2ADB6,Vandalismus,anthropogene Schädigung,F964CG
+419,C64BC8,Klimaschaden,Klima,F964CG
+420,FAFCF5,Schaden durch mechanische Beanspruchung,Abnutzung| Verschleiß,F964CG
+421,AD3A34,Verwitterung,,F964CG
+422,D16G86,Korrosionsinduzierter Schaden,,F964CG
+423,A889A3,Verschmutzung,Schmutz| Ablagerung,F964CG
+424,D28G9A,Erdanhaftungen,Erdreste,A889A3
+425,F8915F,Versinterung,,A889A3
+426,A14228,Verkrustung,,A889A3
+427,D74F16,Staubablagerung,,A889A3
+428,FDD71B,Salzbelastung,Salzsprengung,F964CG
+429,GDF8C2,Zustandsbeschreibung,Merkmalidentifikation| Beschaffenheit| Physischer Objektzustand ,BC5B57
+430,CAB799,Vollständigkeit,Integrität,GDF8C2
+431,F573A5,vollständig,,CAB799
+432,GAD71G,unvollständig,,CAB799
+433,FB6AGB,Stabilität,,GDF8C2
+434,D79DA6,stabil,,FB6AGB
+435,FBA99A,instabil,,FB6AGB
+436,AGBB3C,Festigkeit,,GDF8C2
+437,DG7A1D,fragil,,AGBB3C
+438,DB581C,zugfest,,AGBB3C
+439,G2A47C,druckfest,,AGBB3C
+440,G2F586,biegefest,,AGBB3C
+441,G147AG,schlagfest,,AGBB3C
+442,BF6339,weich,,AGBB3C
+443,FBG2B1,hart,,AGBB3C
+444,AF5C86,spröde,mürbe,AGBB3C
+445,BCG421,elastisch,,AGBB3C
+446,C6GB1C,Veränderung,,GDF8C2
+447,G43DBC,beschädigt,Beschädigung|Schaden,C6GB1C
+448,C77G9C,gealtert,natürliche Alterung,C6GB1C
+449,CC2F9C,historische Veränderung,antike Veränderung,C6GB1C
+450,A5D63G,Veränderung durch frühere Erhaltungsmaßnahmen,Altrestaurierung| Vorbehandlung,C6GB1C
+451,AF857A,Oberflächenveränderung (frühere Maßnahmen),,A5D63G
+452,BB3BBF,überglänzt,überpoliert,AF857A
+453,BB9272,mattiert (frühere Maßnahme),,AF857A
+454,D9G6BA,zerkratzt (frühere Maßnahme),,AF857A
+455,G8368F,aufgeraut (frühere Maßnahme),,AF857A
+456,G95116,vergilbter Überzug,,AF857A
+457,AB2884,Substanzabtrag (frühere Maßnahme),Materialverlust (frühere Maßnahme),A5D63G
+458,B36F5A,abgerundete Kanten,,AB2884
+459,F3819B,beschliffene Fläche,Schleifspuren (frühere Maßnahme),AB2884
+460,DFAFB5,überformt,Überformung,AB2884
+461,C6G641,abgetragene Oberfläche,,AB2884
+462,G8D88A,ausgedünnt,,AB2884
+463,FA68C2,rezente Materialhinzufügung (frühere Maßnahme),Materialreste| rezente Anhaftungen,A5D63G
+464,GD4BG9,Ergänzung (Zustandsbeschreibung),,FA68C2
+465,AB9B7A,Klebstoffreste,,FA68C2
+466,C134GA,Wachsreste,,FA68C2
+467,A6DC45,Plastilinreste,,FA68C2
+468,CCB5D9,Rückstände verwendeter Reinigungsmittel,,FA68C2
+469,G99G66,Reste einer Schutzschicht,,FA68C2
+470,AD6D9F,Silikonreste,,FA68C2
+471,G9D1C8,Maße,,GDF8C2
+472,AG4397,Feuchtigkeitsgehalt,Wassergehalt,GDF8C2
+473,G41GC6,Trocken (Objektzustand),,AG4397
+474,FDB9F5,Feucht (Objektzustand),,AG4397
+475,A255FD,Nass (Objektzustand),Wassergesättigt,AG4397
+476,DAC996,Schadensphänomen,Schadensbild|Beschädigungsart,BC5B57
+477,A7B171,[materialspezifische Schadensphänomene],,DAC996
+478,AF5B1A,[spezifische Schadensphänomene an Metallen],,A7B171
+479,CFC44A,Zinnpest,,AF5B1A
+480,GC4CA7,Patinabildung,Passivierung,AF5B1A
+481,F9C118,Lochkorrosion,Lochfraßkorrosion,AF5B1A
+482,D68BAA,Flächenkorrosion,,AF5B1A
+483,BCDC47,Bimetallkorrosion,galvanische Korrosion| Kontaktkorrosion,AF5B1A
+484,BFDB22,Spannungsrisskorrosion,Transkristalline Korrosion,AF5B1A
+485,F7F2A4,Spaltkorrosion,,AF5B1A
+486,G2AFC3,interkristalline Korrosion,,AF5B1A
+487,B9C457,Bronzekrankheit,,AF5B1A
+488,B19D33,Pseudomorphose,mineralisierte Organik,AF5B1A
+489,G77F84,[spezifische Schadensphänomene an Leder],,A7B171
+490,D4BG7C,roter Zerfall,,G77F84
+491,G1C1DC,[spezifische Schadensphänomene an Glas],,A7B171
+492,BG987D,weeping,schwitzendes Glas| Tröpfchenbildung| weinendes Glas,G1C1DC
+493,DGC3A9,Glaskorrosion,Glaspest| Glaskrankheit,G1C1DC
+494,F4D633,irisierende Farbveränderung,schillernd,G1C1DC
+495,F1621A,[spezifische Schadensphänomene an Holz],,A7B171
+496,FD4C48,[allgemeine Schadensphänomene],,DAC996
+497,B224CD,Formänderung,,FD4C48
+498,G7D438,blasig,Blasenbildung,B224CD
+499,A21DB2,aufgeraut (Schadensphänomen),Aufrauhung,B224CD
+500,C7859F,ausgedehnt,Quellung,B224CD
+501,G23692,geschrumpft,Schwindung,B224CD
+502,A8D9GF,deformiert,Verformung,B224CD
+503,GAC37B,eingedrückt (Schadensphänomen),eingedellt| Abdruck,A8D9GF
+504,B89818,gewellt,bucklig|wellig,A8D9GF
+505,FC4DGB,verworfen,,A8D9GF
+506,CF4199,verdreht,,A8D9GF
+507,C535G6,verbogen,,A8D9GF
+508,ABB9FA,geknickt,gefaltet,A8D9GF
+509,C4A59C,ausgebeult,gewölbt,A8D9GF
+510,D3AGG6,visuelle Veränderung,optische Veränderung,FD4C48
+511,FDC65D,fleckig,Fleckbildung,D3AGG6
+512,D8CBG2,eingetrübt,Trübung,D3AGG6
+513,GA2C4A,mattiert,Glanzverlust,D3AGG6
+514,A4G8FA,farbverändert,Verfärbung,D3AGG6
+515,G8GAA6,nachgedunkelt,verdunkelt,A4G8FA
+516,DF2DFG,verschwärzt,,A4G8FA
+517,ABCF99,verblasst,ausgeblichen,A4G8FA
+518,GDCD91,vergilbt,verbräunt,A4G8FA
+519,B86G16,Materialhinzufügung,Hinzufügung| Ablagerung| Anlagerung,FD4C48
+520,F9F255,fettverschmiert,fettig,B86G16
+521,BBF64G,staubbedeckt,Staubbedeckung| Staubschicht,B86G16
+522,BA75DG,salzausblühend,Salzausblühungen| salzbelastet| Effloreszenz| Kristallbildung,B86G16
+523,B221BB,kontaminiert,,BBF64G
+524,G57G31,biologisch bewachsen,mikrobiell bewachsen| biologischer Bewuchs,B86G16
+525,GD4F94,schimmelbedeckt,Schimmelbefall|schimmlig|Schimmelpilzbefall,G57G31
+526,D48G16,rußbedeckt,Rußablagerung|verrußt| Ruß geschwärzt,B86G16
+527,FC7715,sedimentiert,Erdanhaftungen| Sedimentanhaftungen,B86G16
+528,C3C616,verkrustet,überkrustet| Verkrustung,B86G16
+529,F473B6,abgelagert,Ablagerung| Anlagerung,B86G16
+530,C188DA,Substanzverlust,,FD4C48
+531,A8588A,Fehlstellen aufweisend,löchrig| abgebrochen,C188DA
+532,D45638,erodiert,Erosion,C188DA
+533,C36GDB,abgerieben,Abrieb,C188DA
+534,D99GD4,zerkratzt,verkratzt| Kratzer (Schadensphänomen),C188DA
+535,C5GCB6,zerfressen,Fressspuren,C188DA
+536,A77283,durchwurzelt,,C188DA
+537,CB9GD3,Kohäsionsverlust,,FD4C48
+538,D9C8A4,zersetzt,Zersetzung,CB9GD3
+539,BC1DCG,verhärtet,Verhärtung,CB9GD3
+540,BGA41C,kollabiert,Kollaps| Zusammenbruch,CB9GD3
+541,F6CG68,fragmentiert,Fragmentierung,CB9GD3
+542,B4C3B9,zerschnitten,Schnitt| verschnitten,CB9GD3
+543,G74A2D,gesprungen,gespalten| Sprung| Spalt,CB9GD3
+544,FGG2C4,gebrochen,Bruch,CB9GD3
+545,GB33C3,gerissen,Riss,CB9GD3
+546,FA14C2,rissig,,CB9GD3
+547,GD5454,Oberflächenriss,,FA14C2
+548,D937D1,Craquellée,,FA14C2
+549,BFAC52,Tiefenriss,,FA14C2
+550,F2A5A7,Haarriss,,FA14C2
+551,G84156,offene Fuge,offene Verbindung,CB9GD3
+552,AF7CC8,hohl,Hohlstelle| Hohllage,CB9GD3
+553,BFGD3B,Pitting,Grübchenbildung,CB9GD3
+554,FA9B73,delaminiert,Schichtentrennung| Spaltung,CB9GD3
+555,F97BFF,abschollend,Schollenbildung| abblätternd,CB9GD3
+556,D2364A,abgeplatzt,Abplatzung,CB9GD3
+557,DDFG97,versprödet,Versprödung,CB9GD3
+558,BFCC33,aufgeweicht,Weich geworden| Erweicht,CB9GD3
+559,A8C236,pulvrig,pudernde Oberfläche| pulverisierte Oberfläche,CB9GD3
+560,C9D991,chemische Veränderung,,FD4C48
+561,AA3CA7,versalzen,,C9D991
+562,G3D2F5,korrodiert,Korrosionsprodukt,C9D991
+563,D2FD5A,oxidiert,Oxidation,G3D2F5
+564,DD6CC9,mineralisiert,,C9D991
+565,A9B23D,verkohlt,Verbrennung| Verkohlung,C9D991
+566,B799FA,verätzt,,C9D991
+567,AA6941,[Untersuchungsgerät],Analysegerät,CA1BC5
+568,A9A54D,Spektrometer,,AA6941
+569,C33933,Fourier-Transform-Infrarotspektrometer,FTIR-Spektrometer,A9A54D
+570,C2788C,RFA-Spektrometer,Röntgenfluoreszenz-Spektrometer,A9A54D
+571,DG6841,Computertomograph,CT (Gerät),AA6941
+572,G8D62A,konventionelles Röntgengerät,,AA6941
+573,B538AG,Mikroskop,,AA6941
+574,FC2113,Lichtmikroskop,Optisches Mikroskop,B538AG
+575,A75779,Stereomikroskop,,FC2113
+576,A7FA3B,Polarisationsmikroskop,,FC2113
+577,A9F854,Fluoreszenzmikroskopen,,FC2113
+578,B94DCD,Auflichtmikroskop,,FC2113
+579,A9611D,Durchlichtmikroskop,,FC2113
+580,AG4G3C,Digitalmikroskop,,FC2113
+581,B7AF8G,Konfokalmikroskop,,FC2113
+582,B764C6,Rasterelektronenmikroskop,REM (Gerät),B538AG
+583,G8C987,UV-Lampe,UV-Licht| Schwarzlicht,AA6941
+584,D4A13D,[Untersuchungsmethode],,CA1BC5
+585,G9B788,Materialanalyse,,D4A13D
+586,G17B8B,Analyse der chemischen Zusammensetzung,,G9B788
+587,FCB7A5,Röntgenfluoresezenzanalyse,RFA,G9B788
+588,BFGB1A,Laser Ablation – Inductively Coupled Plasma – Mass Spectrometry,LA-ICP-MS,G9B788
+589,GA6422,Laserinduzierte Plasmaspektroskopie,LIBS|LIPS,G17B8B
+590,G69G4B,Optische Emissionsspektrometrie mit induktiv gekoppeltem Plasma,ICP-OES,G17B8B
+591,DADDD6,Instrumentelle Neutronenaktivierungsanalyse,INAA,G17B8B
+592,DG129D,energiedispersive Röntgenspektroskopie,EDX|EDS,G17B8B
+593,C2DF6G,Fourier-Transform-Infrarotspektrometrie,FTIR,G17B8B
+594,CG676B,Analyse der isotopischen Zusammensetzung,,G9B788
+595,A17652,Multicollector-Inductively Coupled Plasma Mass Spectrometry,MC-ICP-MS,CG676B
+596,G87B12,Thermoionisations-Massenspektrometrie,TIMS,CG676B
+597,D5F8G2,Gaschromatographie mit Massenspektrometrie,GC-MS,CG676B
+598,G13A7B,Strukturanalyse,,G9B788
+599,FFA1AC,Ramanspektroskopie,,G13A7B
+600,D3BFFF,Rasterelektronenmikroskopie,REM (Analysemethode),G13A7B
+601,FB231A,Röntgenuntersuchung,,G13A7B
+602,A2B5A3,konventionelle Radiographie,Röntgen,FB231A
+603,AF9A88,Röntgen-Computertomographie,CT (Analysemethode),FB231A
+604,FFAF3C,Röntgendiffraktion,Röntgenbeugung|XRD,G13A7B
+605,C5BD13,Datierung,,G9B788
+606,B3G5C7,Dendrochronologie,,C5BD13
+607,F6739F,Radiokarbondatierung,C14-Datierung| Radiokarbonmethode|Radiokohlenstoffdatierung,C5BD13
+608,A946B5,chemische Untersuchung,,G9B788
+609,DCD522,Mikro-Quelltest,,A946B5
+610,F66444,Spot-Test,,A946B5
+611,DAA4F8,Oddy-Test,,A946B5
+612,F7AGD2,Probennahme,Probenentnahme,G9B788
+613,DD4383,Brennprobe,,G9B788
+614,BAA12F,Photogrammetrie,,D4A13D
+615,CA7279,visuelle Begutachtung,,D4A13D
+616,B53C8F,UV-Lumineszenz-Untersuchung,,CA7279
+617,D4AC7A,mikroskopische Untersuchung,Mikroskopie,CA7279
+618,A18D95,Konservierungskonzept,Konservierungsplanung|Restaurierungsplanung| Restaurierungskonzept,top
+619,DA4158,Konservierungs-/Restaurierungsziel,,A18D95
+620,AC1786,Zeitplanung,,A18D95
+621,CDD6B5,Risikobeurteilung,,A18D95
+622,GDF23F,Methodik,Vorgehensweise,A18D95
+623,CFGDA3,Maßnahme,durchgeführte Maßnahme| Eingriff| Behandlung,top
+624,F37GBB,[Behandlungsmethode],,CFGDA3
+625,D32A26,Konservierung,,F37GBB
+626,F5G576,präventive Konservierung,präventive Maßnahmen,D32A26
+627,AC16G1,Verpacken,Verpackung,F5G576
+628,D78721,Montage,,F5G576
+629,F285B2,Risikomanagement,,F5G576
+630,GG1924,Monitoring,,F5G576
+631,G98FD4,stabilisierende Konservierung,stabilisierende Maßnahme,D32A26
+632,C6A532,Entsalzung,Entsalzen,G98FD4
+633,B614CA,Feuchtkammermethode,,C6A532
+634,C349C5,Kompressenentsalzung,,C6A532
+635,DA9G57,Badentsalzung,,C6A532
+636,A1B449,Ausspülung,,C6A532
+637,D66263,elektrochemische Entsalzung,,C6A532
+638,F72743,Plasmabehandlung,,G98FD4
+639,DA9CGG,Festigung,Festigen|Sicherung|Stabilisierung,G98FD4
+640,B26D29,temporäre Stabilisierung,temporäre Festigung,DA9CGG
+641,A9FF5A,Tränkung,,DA9CGG
+642,C17A3G,Badtränkung,,A9FF5A
+643,A9D149,Vacuumtränkung,Niederdrucktränkung,C17A3G
+644,CD536F,Pinseltränkung,,A9FF5A
+645,G3368F,Pipettentränkung,,A9FF5A
+646,BFA1CC,Injektion,,A9FF5A
+647,A31C7C,Verstärkung,,DA9CGG
+648,C7427F,Laminierung (Konservierungsmethode),Hinterklebung,A31C7C
+649,D2D988,Trägerbau,,A31C7C
+650,GF41DG,Schutzüberzug aufbringen,Überzug aufbringen| überziehen,G98FD4
+651,AF1F5C,Trocknung,,G98FD4
+652,A44FD4,Gefriertrocknung,Sublimationstrocknung| Lyophilisierung| Lyophilisation,AF1F5C
+653,C79561,Restaurierung,Restaurierungsmethode| Restaurierungsmaßnahme,F37GBB
+654,CDD613,Reinigung,Reinigen,C79561
+655,FF8792,Trockenreinigung,trockene Reinigung| mechanische Reinigung,CDD613
+656,C3733A,Feuchtreinigung,feuchte Reinigung,CDD613
+657,A194CF,Nassreinigung,Spülung|Auswaschung| nasse Reinigung,CDD613
+658,G814D2,Freilegung,Freilegen,C79561
+659,A6A248,maschinelle Freilegung,,G814D2
+660,G3GB59,manuelle Freilegung,,G814D2
+661,G8A626,nasschemische Freilegung,,G814D2
+662,A13CD1,Klebung,Kleben|Fügung|Babbe,C79561
+663,F589G5,Infiltrationsklebung,,A13CD1
+664,AD143A,Aufbaumethode,,A13CD1
+665,F2BDGC,punktuelle Heftung,,A13CD1
+666,A24C1D,temporäre Fixierung,provisorische Fixierung| temporäre Montage,A13CD1
+667,CGC619,Ergänzung (Restaurierungsmethode),Ergänzen,C79561
+668,GAD222,Einfügung,,CGC619
+669,CBDC4A,Manschettenergänzung,,CGC619
+670,DAA82A,einseitige Manschettenergänzung,,CBDC4A
+671,D152G6,beidseitige Manschettenergänzung,,CBDC4A
+672,A6F2C7,Tonkernergänzung,,CGC619
+673,BD119A,Retusche,Kolorieren|Färben,CGC619
+674,D865C3,Überarbeitung,Rerestaurierung,C79561
+675,F57A2A,temporäre Stabilisierung entfernt,,D865C3
+676,DGF99C,Blockbergung aufgelöst,Blockauflösung| Blockbergung ausgeräumt,D865C3
+677,C6C3CF,frühere Restaurierungsmaterialien entfernt,,D865C3
+678,CA59C2,Klebungen entfernt,,C6C3CF
+679,B2642A,Oberflächenbeschichtungen entfernt,,C6C3CF
+680,FGBB54,Ergänzungsmaterialien entfernt,,C6C3CF
+681,C364G1,Konservierungs- und Restaurierungsmaterialien,,CFGDA3
+682,C421BF,Lösungsmittel,Lösemittel|Reinigungsmittel,C364G1
+683,G34563,Siedegrenzbenzin,Reinigungsbenzin| Waschbenzin| Terpentinersatz| Leichtbenzin,C421BF
+684,A32B47,Shellsol A,,G34563
+685,A7B4F9,Shellsol T,,G34563
+686,DFD1B7,Wasser,,C421BF
+687,B6C1A7,Destilliertes Wasser,,DFD1B7
+688,BBF7BG,Demineralisiertes Wasser ,Deionisiertes Wasser| vollentsalztes Wasser,DFD1B7
+689,D72F3A,Aceton,,C421BF
+690,BBA28A,Ethanol,Spiritus| Ethylalkohol| Äthanol| Alkohol,C421BF
+691,B77A8F,Ethylacetat,Essigsäureethylester| Ethansäureethylester| Essigester,C421BF
+692,D627B2,Toloul,Methylbenzol,C421BF
+693,GGD87G,Coloradol,,C421BF
+694,AFC696,2-Butanon,MEK| Methyl Ethyl Keton| Butanon,C421BF
+695,G46243,Propylacetat,Essigsäurepropylester,C421BF
+696,D347D6,Terpentinöl,Balsamterpentinöl,C421BF
+697,BDG3D5,Xylol,,C421BF
+698,F87124,Komplexbildner,Chelatbildner,C364G1
+699,D9F9D8,Ethylendiamintetraessigsäure,ETDA,F87124
+700,CC2F8A,Titriplex III,,D9F9D8
+701,F49B77,Thioharnstoff,,F87124
+702,ACFF37,Korrosionsinhibitor,,C364G1
+703,B6B615,Benzotriazol,BTA,ACFF37
+704,BADDA1,Tannin,,ACFF37
+705,A75619,Natriumnitrit,,ACFF37
+706,F845F7,Diethanolamin,,ACFF37
+707,B3FCA1,Reduktionsmittel,,C364G1
+708,D4A6D1,Natriumborhydrid,NaBH4,B3FCA1
+709,FCA8C9,Natriumthiosulfat,,B3FCA1
+710,CB3941,Natriumdithionit,,B3FCA1
+711,B614CD,Natriumsulfit,,B3FCA1
+712,A7C8CB,Plasma,,B3FCA1
+713,BB7D84,Stickstoffplasma,,A7C8CB
+714,C4F616,Argonplasma,,A7C8CB
+715,CD75GD,Methanplasma,,A7C8CB
+716,CC687C,Sauerstoffplasma,,A7C8CB
+717,A2B746,Base,,C364G1
+718,AA8A54,Thiosulfat,,A2B746
+719,A5D92A,Ammoniak,NH3,A2B746
+720,GG3G4B,Natriumhydroxid,NaOH| Ätznatron| Natronlauge,A2B746
+721,CB2D46,Natriumcarbonat,Na2CO3| Soda| Waschsoda,A2B746
+722,FGF575,Säure,,C364G1
+723,F54686,Ascorbinsäure,,FGF575
+724,D3A484,Oxalsäure,C2H2O4| Kleesäure| Ethandidicarbonsäure,FGF575
+725,G7BADF,Thioglykolsäure,,FGF575
+726,B7395G,Schwefelsäure,H2SO4,FGF575
+727,GA33BC,Salzsäure,HCl,FGF575
+728,AA69FB,Ameisensäure,,FGF575
+729,GBC8AC,Zitronensäure,,FGF575
+730,B7B8B6,[Adhäsivstoff],Klebemittel|Festigungsmittel| Bindemittel,C364G1
+731,A1D125,synthetisches Polymer,Kunststoff| synthetisches Harz,B7B8B6
+732,CD13GA,Cyclododecan,,A1D125
+733,AF31AG,Epoxidharz,,A1D125
+734,D2D671,Araldite 2020,Araldit 20/20,AF31AG
+735,A57386,Araldit BY 158,,AF31AG
+736,DAA17A,RenPaste™ SV/HV 427,Araldit SV 426,AF31AG
+737,D5F7BC,Araldit AY 103,,AF31AG
+738,D8B3D6,Araldit XB 260,,AF31AG
+739,C3G438,UHU Plus Schnellfest,,AF31AG
+740,G12F98,UHU Plus Endfest 300,,AF31AG
+741,D38147,Hxtal NYL-1,,AF31AG
+742,BB9249,EPO-TEK 301,,AF31AG
+743,F5G8DB,Ebalta AH 100,AH 100,AF31AG
+744,A99485,Biresin LS/LM,,AF31AG
+745,GFD582,Acrylharz,Polyacrylat| Acrylpolymere,A1D125
+746,A14455,Paraloid B72,Acryloid B72| Paraloid B-72,GFD582
+747,AFF6GA,Paraloid B44,,GFD582
+748,B8ABD9,Paraloid B48N,,GFD582
+749,B15G98,Kallocryl,,GFD582
+750,G23A9A,Technovit 5071,,GFD582
+751,A64281,Technovit 2000 LC,,GFD582
+752,C77887,Acrystal,,GFD582
+753,B69C57,Acrylic One,,GFD582
+754,CG2863,Ebacryl,,GFD582
+755,C4A859,Plastogen G,,GFD582
+756,C622FG,Plastogen EP,,GFD582
+757,GBA321,Plexigum,,GFD582
+758,A1C48C,Lascaux 498 HY,,GFD582
+759,D5B73B,Plexisol B 597,,GFD582
+760,D9F783,Cyanacrylat,Sekundenkleber| Cyanoacrylat,GFD582
+761,F584FC,Loctite,,D9F783
+762,B572B5,Polyvinylbutyral,PVB,A1D125
+763,A974A4,Mowital B30H,,B572B5
+764,F97896,Mowital B60H,,B572B5
+765,DF5773,Polyvinylacetat,PVAC| PVA,A1D125
+766,A447D9,Mowilith 50,,DF5773
+767,F16511,Mowilith D025,,DF5773
+768,AF8F61,Mowilith DV,,DF5773
+769,A42BD6,Ponal Classic,,DF5773
+770,C838C1,Polyvinylalkohol,PVAL,A1D125
+771,D41661,Cellulosederivat,,A1D125
+772,A44D5F,Celluloseether,,D41661
+773,DD4B75,Klucel® G,,A44D5F
+774,F84988,Methocel A4C,,A44D5F
+775,A9A929,Celluloseester,,D41661
+776,GC7998,Cellulosenitrat,,A9A929
+777,FD8AG2,Pantarol® Metallschutz Nr. 100,,GC7998
+778,C65F47,Mecosan L-TR,,GC7998
+779,GC6999,Zaponlack,,GC7998
+780,A5D2D1,Archäocoll 2000 N,,GC7998
+781,F89522,Polyethylenglycol,PEG,A1D125
+782,DF633G,Melamin-Formaldehydharz,Melaminharz,A1D125
+783,BGACD3,Arigal C,,DF633G
+784,D2F2D5,Lyfix DML,,DF633G
+785,FF4767,Lyofix CHN,,DF633G
+786,C4D6G3,Kauramin® Tränkharz 800,Kauramin CE5549,DF633G
+787,BFB162,Kauramin CE 5549,,DF633G
+788,B6CAB5,Kauramin® Tränkharz 801,,DF633G
+789,F8A93F,Polyesterharz,,A1D125
+790,DAC425,Akemi Marmorkitt 1000,,F8A93F
+791,D39264,Palatal® P 4-01,,F8A93F
+792,A3G356,Polyurethan,PU| PUR,A1D125
+793,AG2965,natürliches Polymer,Naturharz,B7B8B6
+794,C176FC,Schellack,,AG2965
+795,GD86C1,Proteinleim,,C176FC
+796,FA91B1,Glutinleim,Kollagen| Tierleim,GD86C1
+797,F5BDAB,Kaseinleim,Casein,GD86C1
+798,BA71DA,Stärkeleim,Stärkeklebstoff,C176FC
+799,C4AG61,Cellulose,,C176FC
+800,C143C4,Dextrinleim,Dextrin,C176FC
+801,G379BF,Gummi arabicum,,C176FC
+802,GC7994,Kanadabalsam,Canadabalsam,C176FC
+803,D769C3,Dammarharz,,C176FC
+804,B2F4F2,Mastix,,C176FC
+805,FBFFF5,[Abform- und Ergänzungsmaterial],Abformmaterial| Ergänzungsmaterial,C364G1
+806,A44BG6,Silikonkautschuk,,FBFFF5
+807,DA841D,additionsvernetzender Silikonkautschuk,,A44BG6
+808,C76568,Smooth On Rebound 25,,DA841D
+809,AF6D7D,Smooth On Mold Star 30,,DA841D
+810,GCDG5D,Nedform Silikon Addition Transparent 25,,DA841D
+811,C5G53A,Dentalsilikon,,DA841D
+812,GD9CA3,kondensationsvernetzender Silikonkautschuk,,A44BG6
+813,A6CA1C,Elastosil M 4503,,GD9CA3
+814,DB5G7D,Elastosil M4514,,GD9CA3
+815,C9C7C7,Elastosil M3500,,GD9CA3
+816,A8GFCC,Bluesil RTV 3325,Rhodorsil RTV 3325,GD9CA3
+817,AC1C85,Silikon Kondensation 20 A+B,Nedsil 20 TLV ,GD9CA3
+818,D7A4BC,Fett,,FBFFF5
+819,D81175,Vaseline,,D7A4BC
+820,AF1328,Stearin,,D7A4BC
+821,DG8FG3,Modelliermasse,,FBFFF5
+822,CB4G84,Wachs,,DG8FG3
+823,C9AFG9,Mikrokristallines Wachs,,CB4G84
+824,F6344G,Cosmoloid H80,,C9AFG9
+825,A8245D,Ton <Restaurierungsmaterial>,,DG8FG3
+826,A2B583,Plastilin,,DG8FG3
+827,GD5FG6,Gips (Restaurierungsmaterial),,DG8FG3
+828,CD784B,Alabaster Modellgips,,GD5FG6
+829,C35AG4,Exaduro Gips,⍺-Gips,GD5FG6
+830,A3D23D,Moltofill,,GD5FG6
+831,D24653,Keramiplast®,,GD5FG6
+832,D2G12A,Naturkautschuk,Latex| Gummi elasticum,FBFFF5
+833,DFDG2A,Givul MR,,D2G12A
+834,C97B35,Revultex,,D2G12A
+835,BGGCA4,Verstärkungsfaser,,C364G1
+836,F61BGA,Glasfasergewebe,Glasfaser,BGGCA4
+837,A8272G,Japanpapier,,BGGCA4
+838,CD477D,Kohlefaser,Carbonfaser|Kohlenstofffaser,BGGCA4
+839,FGBB8G,Naturseide,,BGGCA4
+840,GF1639,Goldschlägerhaut,,BGGCA4
+841,BB78D2,Füllstoff,,C364G1
+842,B9D357,Hohlglaskügelchen,Mikro-Hohlglaskügelchen,BB78D2
+843,FC6F82,Graphit,,BB78D2
+844,C1BBFB,Metallpulver,,BB78D2
+845,BFB3B9,Talkum,,BB78D2
+846,DA86F8,pyrogene Kieselsäure,Pyrogenes Siliziumdioxid| Aerosil| amorphe Kieselsäure,BB78D2
+847,GGFD3F,Aerosil,,DA86F8
+848,D38D51,HDK,,DA86F8
+849,A17G33,Holzmehl,,BB78D2
+850,G2G253,Kreide,,BB78D2
+851,CCCC7G,Öl,,C364G1
+852,G44C1A,Leinöl,,CCCC7G
+853,A28B4D,Auro Naturharzölimpregniergrund Nr. 121,Auro Öl| Holzöl,CCCC7G
+854,F3DB41,Auro Hartöl Nr. 126,Holzöl,CCCC7G
+855,AFD671,Farbstoff,farbgebendes Material,C364G1
+856,F64B9C,Pigment,,AFD671
+857,G5733B,Dispersionsfarbe,,AFD671
+858,C632FD,Acrylfarbe,,G5733B
+859,C9GD44,Vollton-/Abtönfarbe,,G5733B
+860,G5G1DC,Ölfarbe,,AFD671
+861,F49579,Blattgold,,AFD671
+862,C1G6C8,Blattsilber,,AFD671
+863,DBAD15,Schlagmetall,,AFD671
+864,ADD53A,Strahlmittel,Strahlgut| Feinstrahlmittel,C364G1
+865,DF9GCF,Edelkorund,,ADD53A
+866,FGB66B,Glasperlen,,ADD53A
+867,B71F12,Walnussschalenganulat,,ADD53A
+868,D8C292,Kunststoffgranulat,,ADD53A
+869,D9G356,[Stütz- und Verpackungsmaterial],,C364G1
+870,DD3858,Acrylglas,Plexiglas,D9G356
+871,CBBF13,Styrodur,extrudiertes Polystyrol ,D9G356
+872,CCB66C,Styropor,,D9G356
+873,BB8D78,Polycarbonat,,D9G356
+874,A7824C,Makrolon,,BB8D78
+875,F91427,Polyethylen-Schaum,,D9G356
+876,GA1687,Ethafoam,,F91427
+877,A93F6C,Plastazote,,F91427
+878,A33F4B,Seidenpapier,,D9G356
+879,DAG754,Kartonage,,D9G356
+880,F432G4,Tyvek,,D9G356
+881,F8ADGD,Folie,,D9G356
+882,F67D14,Aluminiumverbundfolie,,F8ADGD
+883,G2DA3A,Aluminiumfolie,,F8ADGD
+884,F8G977,Zinnfolie,,F8ADGD
+885,B6F5BG,PE-Folie,,F8ADGD
+886,GDB246,Adsorbens,Adsorptionsmittel,D9G356
+887,C38B35,Trockenmittel,,GDB246
+888,A8B27G,Silicagel,,C38B35
+889,B33968,Molekularsieb,Molsieb,C38B35
+890,F443FD,Schadstoffabsorber,,GDB246
+891,C1DG79,Aktivkohlegewebe,Kohlevlies,F443FD
+892,BFCF37,RP Sauerstoffabsorber,,F443FD
+893,D4FC62,RP-K Sauerstoffabsober,,BFCF37
+894,BG5FG6,RP-A Sauerstoffabsober,,BFCF37
+895,C93638,"Konservierungs- und Restaurierungswerkzeuge
+","Konservierungs- und Restaurierungsequipment
+",CFGDA3
+896,GF9C49,technische Geräte,,C93638
+897,G487C2,Feinstrahlgerät,Mikrostrahlgerät| Sandstrahlgerät,GF9C49
+898,D8G747,Mikromotor,,GF9C49
+899,C4C6B6,Schleifkörper,,GF9C49
+900,ABF57G,Diamantschleifkörper,,C4C6B6
+901,A97F31,Gummischleifkörper,Gummipolierer,C4C6B6
+902,CDF423,Metallfräser,,C4C6B6
+903,A22C84,Korundschleifkörper,,C4C6B6
+904,C5A318,Ultraschallgerät,,GF9C49
+905,C871CB,Ultraschallfeinmeißel,,GF9C49
+906,BBB987,Absauganlage,,GF9C49
+907,GF3586,Druckluft,,GF9C49
+908,C2112G,Gefriertrocknungsanlage,,GF9C49
+909,DAC482,Lötvorrichtung,,GF9C49
+910,D7GGGG,Wärmeschrank,Wärmekammer,GF9C49
+911,F8323G,industrielle Mikrowellenkammer,Mikrowelle,GF9C49
+912,C99F9G,Plasmaanlage,,GF9C49
+913,A4G4G1,Heißluftföhn,,GF9C49
+914,C9G1B6,Airbrush-System,,GF9C49
+915,FG9C55,Exsikkator,,GF9C49
+916,FA9542,Schmelzofen,,GF9C49
+917,D941BB,manuelle Werkzeuge,,C93638
+918,CC2BBB,Pinsel,,D941BB
+919,C4569A,Bürste,,D941BB
+920,CG825A,Wattestäbchen,,D941BB
+921,D84847,Wattepads,,D941BB
+922,D11BD4,Gaze,,D941BB
+923,D1A63D,Putzholz,,D941BB
+924,F91CBB,Radiergummi,,D941BB
+925,A7B5AA,Groom/Stick®,,D941BB
+926,B28GC7,Zellstoff,,D941BB
+927,AA4F93,Textil,,D941BB
+928,A341F9,Schwamm,,D941BB
+929,F71C33,Skalpell,,D941BB
+930,D1C67A,Metallschaber,Dreikantschaber,D941BB
+931,ACB46G,Stachelschweinborste,,D941BB
+932,F19194,Nadel,,D941BB
+933,F18C56,Holzschaber,,D941BB
+934,G33846,Acrylglasschaber,Plexiglasschaber,D941BB
+935,A48485,Draht,,D941BB
+936,BA264C,Omega-Häkchen,,A48485
+937,F85978,Bindedraht,,A48485
+938,C3A182,Nachbildung für wissenschaftliche Zwecke,Nachbilden|Kopieren,CFGDA3
+939,G79CAC,[Vorgehensweise],,C3A182
+940,DAG2A8,Abformung,,G79CAC
+941,G52378,analoge Abformung,,DAG2A8
+942,A2G7B9,Formbau,,G52378
+943,D51B5G,Isolierung,Isolieren| Absperren,A2G7B9
+944,C1218G,Abformung (Methode),Abformen,A2G7B9
+945,CC67B2,Stützkapselbau,,A2G7B9
+946,FFA16B,[Formtyp],[Formart],G52378
+947,G967G1,Spiegelform,,FFA16B
+948,DC3F7A,Quetschform,,FFA16B
+949,ADCC8A,Laminierform,,FFA16B
+950,B1DB9G,Gussform,,FFA16B
+951,C369CB,Steiggussform,,FFA16B
+952,A15D7G,Schwenkform,,FFA16B
+953,A2GC16,Galvanoform,,FFA16B
+954,FBGFC2,[Formaufbau],,G52378
+955,F7G7CB,Einteilige Form,,FBGFC2
+956,B2D9C9,Mehrteilige Form,,FBGFC2
+957,GC14B8,3D-Digitalisierung,3D-Scan (Abformmethode),DAG2A8
+958,F8F7CF,Kopieherstellung,,G79CAC
+959,D9F7AC,Formausguss,,F8F7CF
+960,BAB7B1,Galvanisieren,,F8F7CF
+961,D772G6,3D-Druckverfahren,3D-Printing| dreidimensionales Drucken,F8F7CF
+962,FA2332,Rekonstruktion (Methode),,G79CAC
+963,G6282F,Rückformung,,FA2332
+964,BDCBC3,Ergänzung (an Kopie),,FA2332
+965,G59852,Reproduktion (Methode),,G79CAC
+966,BD7FF8,Modellanfertigung,,G79CAC
+967,F1F372,Kolorierung,Kolorieren|Färben,G79CAC
+968,C11192,[Nachbildungsergebnisse],,C3A182
+969,A7FC45,Kopie ,,C11192
+970,B689B6,Kunstharzkopie,,A7FC45
+971,D2GGAC,Gipskopie,,A7FC45
+972,D9CC3C,Galvanoplastik,,A7FC45
+973,D532GF,Rekonstruktion (Objekt),,C11192
+974,C5GA26,Reproduktion (Objekt),,C11192
+975,F9549F,Modell,,C11192
+976,DAB4B7,Handlungsempfehlung,,top
+977,D1CFD5,Lagerungsbedingungen,,DAB4B7
+978,D949G6,Handhabung,Händelbarkeit,DAB4B7
+979,BGG5A6,Transportbedingungen,,DAB4B7
+980,D6A11G,Ausstellungsparameter,,DAB4B7
+981,CD5C3F,Gesundheitsschutz,,DAB4B7
+982,C8CG15,Dokumentation,,top
+983,D3AF3A,Zustandsdokumentation,Zustandsbericht,C8CG15
+984,CB7747,Bildgebende Dokumentation,,D3AF3A
+985,FD2B2B,Röntgenbild,,CB7747
+986,C33D85,Zustandsfoto,,CB7747
+987,F58F6D,3D-Scan,,CB7747
+988,D9A6FA,Zustandskartierung,Schadenskartierung,CB7747
+989,D7D443,Zustandsbericht ,Zustandsreport| schriftliche Dokumentation,D3AF3A
+990,A8D3G1,Maßnahmenbericht,Restaurierungsbericht|Restaurierungsprotokoll|Maßnahmendokumentation,C8CG15
+991,G76B7G,Technologische Auswertung,Interpretation,C8CG15
+992,,,,
