@@ -1,0 +1,2336 @@
+{
+  "Elastosil 4503 3500": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Gips": {
+    "term": "Gips",
+    "canonical": "Gips",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Biresin": {
+    "term": "Biresin",
+    "canonical": "Biresin LS/LM",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Wacker 4503 3500": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Biresin LM": {
+    "term": "Biresin LS/LM",
+    "canonical": "Biresin LS/LM",
+    "score": 0.8696,
+    "is_fuzzy": true
+  },
+  "Palatal P4FL": {
+    "term": "Palatal P4FL",
+    "canonical": "Palatal® P 4-01",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Wacker 4503": {
+    "term": "Wacker 4503",
+    "canonical": "Silikonkautschuk",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Elastosil 4503 3501": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Palatal P4 FL": {
+    "term": "Palatal P4 FL",
+    "canonical": "Palatal® P 4-01",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Wacker 4503 3501": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Elastosil 4503": {
+    "term": "Elastosil M 4503",
+    "canonical": "Elastosil M 4503",
+    "score": 0.9333,
+    "is_fuzzy": true
+  },
+  "Palatal": {
+    "term": "Palatal",
+    "canonical": "Palatal® P 4-01",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Silikon": {
+    "term": "Silikon",
+    "canonical": "Silikon Kondensation 20 A+B",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Gießmasse 56": {
+    "term": "Gießmasse 56",
+    "canonical": "Gießmasse 56",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Araldit XW 396": {
+    "term": "Araldit XW 396",
+    "canonical": "Araldit M CY 212",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Wacker Silikon": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Köraform": {
+    "term": "Köraform",
+    "canonical": "Silikonkautschuk",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Wacker 533": {
+    "term": "Wacker 533",
+    "canonical": "Silikonkautschuk",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Wacker 539": {
+    "term": "Wacker 539",
+    "canonical": "Silikonkautschuk",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Palatal 927": {
+    "term": "Palatal 927",
+    "canonical": "Palatal® P 4-01",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Köraform K25": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Köraform K31": {
+    "term": "Köraform K31",
+    "canonical": "Silikonkautschuk",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Köraform K 25": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silikonkautschuk": {
+    "term": "Silikonkautschuk",
+    "canonical": "Silikonkautschuk",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Kupfer": {
+    "term": "Kupfer",
+    "canonical": "Kupfer",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Araldit": {
+    "term": "Araldit",
+    "canonical": null,
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Bronze": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Araldit AY 103": {
+    "term": "Araldit AY 103",
+    "canonical": "Araldit AY 103",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Silkonkautschuk": {
+    "term": "Silikonkautschuk",
+    "canonical": "Silikonkautschuk",
+    "score": 0.9677,
+    "is_fuzzy": true
+  },
+  "Messingpulver": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Plexiglas": {
+    "term": "Plexiglas",
+    "canonical": "Acrylglas",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Araldit M": {
+    "term": "Araldit",
+    "canonical": null,
+    "score": 0.875,
+    "is_fuzzy": true
+  },
+  "Mecosan S": {
+    "term": "Mecosan S",
+    "canonical": "Mecosan S",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Acrylglaskleber 111": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Reckli Si Gießmasse": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Plexigum": {
+    "term": "Plexigum",
+    "canonical": "Plexigum",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Glasseide": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Technovit": {
+    "term": "Technovit",
+    "canonical": null,
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Wacker 3500 4503": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Akemi": {
+    "term": "Akemi",
+    "canonical": "Akemi Marmorkitt 1000",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Wacker Elastosil": {
+    "term": "Wacker Elastosil",
+    "canonical": "Silikonkautschuk",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Zinn": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Messing": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Nedsil transparent 25": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Palatal P4L 222": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Palatal P 4L 222": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silikon Wacker Elastosil": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Holz": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Ölfarbe": {
+    "term": "Ölfarbe",
+    "canonical": "Ölfarbe",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Pantarol": {
+    "term": "Pantarol",
+    "canonical": "Pantarol® Metallschutz Nr. 100",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Silikon Köraform": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Epoxidharz": {
+    "term": "Epoxidharz",
+    "canonical": "Epoxidharz",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Palesit 380": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Palesit 385": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Glasfarben": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "zerstoßenes Glas": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Elastosil M": {
+    "term": "Elastosil",
+    "canonical": null,
+    "score": 0.9,
+    "is_fuzzy": true
+  },
+  "Kunstharz": {
+    "term": "Kunstharz",
+    "canonical": "Kunstharz",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Kunststoff": {
+    "term": "Kunststoff",
+    "canonical": "synthetisches Polymer",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Galvano": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Guß": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Wacker 3500": {
+    "term": "Wacker 3500",
+    "canonical": "Silikonkautschuk",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Ebaltakapsel": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Graphitpulver": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Wacker Elastosil 4503 3500": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Biresin LS": {
+    "term": "Biresin LS/LM",
+    "canonical": "Biresin LS/LM",
+    "score": 0.8696,
+    "is_fuzzy": true
+  },
+  "Silikonkautschuk Elastosil Wacker": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Palatal P4L 227": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Bronzepulver": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Palesit 381 386": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silikon Wacker": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silikonkautschuk RTV 533 539": {
+    "term": "Silikonkautschuk RTV M 532",
+    "canonical": "Silikonkautschuk",
+    "score": 0.8889,
+    "is_fuzzy": true
+  },
+  "Nedsil Addition 25": {
+    "term": "Nedsil Addition 25",
+    "canonical": "Silikonkautschuk",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Exaduro": {
+    "term": "Exaduro",
+    "canonical": "Exaduro Gips",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "AH 100": {
+    "term": "AH 100",
+    "canonical": "Ebalta AH 100",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Pleximon": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Palatal P4 L 22Z": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Multidur": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "P4L22 Z": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Conductive Epoxy": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Circuit Works": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silikon Ex": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Wackersilikon 4503": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Bluesil RTV 3325": {
+    "term": "Bluesil RTV 3325",
+    "canonical": "Bluesil RTV 3325",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Almod": {
+    "term": "Almod",
+    "canonical": "Hartgips",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "AH100": {
+    "term": "AH 100",
+    "canonical": "Ebalta AH 100",
+    "score": 0.9091,
+    "is_fuzzy": true
+  },
+  "Glasfasermatten": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Wacker Silikone RTV M 539": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Wacker Silikone RTV M 533": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Epoxidkunstharz Biresin LM": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Hartgips": {
+    "term": "Hartgips",
+    "canonical": "Hartgips",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Silikonkautschuk kv": {
+    "term": "Silikonkautschuk",
+    "canonical": "Silikonkautschuk",
+    "score": 0.9143,
+    "is_fuzzy": true
+  },
+  "Hartgipslaminat": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Talkum": {
+    "term": "Talkum",
+    "canonical": "Talkum",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Aerosil": {
+    "term": "Aerosil",
+    "canonical": null,
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Pigmente": {
+    "term": "Pigment",
+    "canonical": "Pigment",
+    "score": 0.9333,
+    "is_fuzzy": true
+  },
+  "Araldit M CY 212": {
+    "term": "Araldit M CY 212",
+    "canonical": "Araldit M CY 212",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Formalose": {
+    "term": "Formalose",
+    "canonical": "Formalose",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Plastogen": {
+    "term": "Plastogen",
+    "canonical": null,
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Silber 925 000": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Nedsil Addition Transparent 25": {
+    "term": "Nedform Silikon Addition Transparent 25",
+    "canonical": "Nedform Silikon Addition Transparent 25",
+    "score": 0.8696,
+    "is_fuzzy": true
+  },
+  "Bulit": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Araldit CY 212": {
+    "term": "Araldit M CY 212",
+    "canonical": "Araldit M CY 212",
+    "score": 0.9333,
+    "is_fuzzy": true
+  },
+  "Silikonkautschuck": {
+    "term": "Silikonkautschuk",
+    "canonical": "Silikonkautschuk",
+    "score": 0.9697,
+    "is_fuzzy": true
+  },
+  "Revultex": {
+    "term": "Revultex",
+    "canonical": "Revultex",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Bronzedraht": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Zaponlack": {
+    "term": "Zaponlack",
+    "canonical": "Zaponlack",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Silberlot 4003 Degussa": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Eisendraht": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Plastogen G": {
+    "term": "Plastogen G",
+    "canonical": "Plastogen G",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Araldit M GY 212": {
+    "term": "Araldit M CY 212",
+    "canonical": "Araldit M CY 212",
+    "score": 0.9375,
+    "is_fuzzy": true
+  },
+  "Gipskeilform": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Plastogen glasklar": {
+    "term": "Plastogen glasklar",
+    "canonical": "Plastogen G",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Plastogen schnellhärtend": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Kupferblech": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "R R Einbettmasse": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Wachs": {
+    "term": "Wachs",
+    "canonical": "Wachs",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Silber925 000": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Feingoldfarbe": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Latex": {
+    "term": "Latex",
+    "canonical": "Naturkautschuk",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Ebalta": {
+    "term": "Ebalta",
+    "canonical": "Ebalta AH 100",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Araldit BY 158": {
+    "term": "Araldit BY 158",
+    "canonical": "Araldit BY 158",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Modellgips": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Nedsil 25": {
+    "term": "Nedsil 25",
+    "canonical": "Silikonkautschuk",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Orfit": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Feinsilberdraht": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Nedsil 25 Addition": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Rindsfell": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Escheholz": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Kieferholz": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Schweinsleder": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Araldit AH 100": {
+    "term": "Araldit AY 103",
+    "canonical": "Araldit AY 103",
+    "score": 0.8571,
+    "is_fuzzy": true
+  },
+  "AH100 Epoxiharz": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Epoxidharz AH 100": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silber": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Bluesil CATA 6h": {
+    "term": "Bluesil CATA 6h",
+    "canonical": "Silikonkautschuk",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Bluesil Cata Thixo": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "ebalta AH 100": {
+    "term": "Ebalta AH 100",
+    "canonical": "Ebalta AH 100",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "TG": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silikon Bluesil RTV 3329": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Bluesil Cata 6H": {
+    "term": "Bluesil CATA 6h",
+    "canonical": "Silikonkautschuk",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Bluesil Cata PC Thixo": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Kunstharz ebalta AH 100": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silikon Bluesil RTV 3325": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Acrystal Basic": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Acrystal Prima": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Acrystal Thixotrope": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Mold Star": {
+    "term": "Mold Star 30",
+    "canonical": "Silikonkautschuk",
+    "score": 0.8571,
+    "is_fuzzy": true
+  },
+  "Nedsil 20": {
+    "term": "Nedsil 20",
+    "canonical": "Silikonkautschuk",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Wacker Elastosil M4503 2": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Acrystal": {
+    "term": "Acrystal",
+    "canonical": "Acrystal",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Bluesil 3325": {
+    "term": "Bluesil RTV 3325",
+    "canonical": "Bluesil RTV 3325",
+    "score": 0.8571,
+    "is_fuzzy": true
+  },
+  "Ebalta AH 100": {
+    "term": "Ebalta AH 100",
+    "canonical": "Ebalta AH 100",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Elastosil M4514": {
+    "term": "Elastosil M4514",
+    "canonical": "Elastosil M4514",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Exaduro Hartgips": {
+    "term": "Exaduro Gips",
+    "canonical": "Exaduro Gips",
+    "score": 0.8571,
+    "is_fuzzy": true
+  },
+  "Glasvlies": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Lignoflock": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Multi Dur": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Glasfasermatte": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Köraform K28": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Elastosil 4515": {
+    "term": "Elastosil M4514",
+    "canonical": "Elastosil M4514",
+    "score": 0.8966,
+    "is_fuzzy": true
+  },
+  "Titanweiß": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Biresein": {
+    "term": "Biresin",
+    "canonical": "Biresin LS/LM",
+    "score": 0.9333,
+    "is_fuzzy": true
+  },
+  "Nedform Transparent 25": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Elastosil M 4514": {
+    "term": "Elastosil M4514",
+    "canonical": "Elastosil M4514",
+    "score": 0.9677,
+    "is_fuzzy": true
+  },
+  "Wacker Elastosil 4503": {
+    "term": "Wacker Elastosil",
+    "canonical": "Silikonkautschuk",
+    "score": 0.8649,
+    "is_fuzzy": true
+  },
+  "Wacker 4514": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Palatal P4": {
+    "term": "Palatal P4",
+    "canonical": "Palatal® P 4-01",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Silikonkautschuk 56": {
+    "term": "Silikonkautschuk",
+    "canonical": "Silikonkautschuk",
+    "score": 0.9143,
+    "is_fuzzy": true
+  },
+  "Silikonkautschuk RTV M 532": {
+    "term": "Silikonkautschuk RTV M 532",
+    "canonical": "Silikonkautschuk",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Mahlkorn K3X7N": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Perlpolymeriast PZN": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Glaskügelchen": {
+    "term": "Hohlglaskügelchen",
+    "canonical": "Hohlglaskügelchen",
+    "score": 0.8667,
+    "is_fuzzy": true
+  },
+  "Quetschform": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Wacker RTV M 532": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Feinsilber": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Araldit 2020": {
+    "term": "Araldit 20/20",
+    "canonical": "Araldite 2020",
+    "score": 0.96,
+    "is_fuzzy": true
+  },
+  "Glass ide": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Wacker": {
+    "term": "Wacker",
+    "canonical": "Silikonkautschuk",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "AH100 Student": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Ebalta AH100": {
+    "term": "Ebalta AH 100",
+    "canonical": "Ebalta AH 100",
+    "score": 0.96,
+    "is_fuzzy": true
+  },
+  "Bluesil": {
+    "term": "Bluesil",
+    "canonical": null,
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Nedform Silikon transparent 25": {
+    "term": "Nedform Silikon Addition Transparent 25",
+    "canonical": "Nedform Silikon Addition Transparent 25",
+    "score": 0.8696,
+    "is_fuzzy": true
+  },
+  "Gipsmasse 56": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Epoxid": {
+    "term": "Epoxid",
+    "canonical": "Epoxidharz",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Galvanoplastik": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Gipsschwenkform": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silikokautschuk": {
+    "term": "Silikonkautschuk",
+    "canonical": "Silikonkautschuk",
+    "score": 0.9677,
+    "is_fuzzy": true
+  },
+  "Feinsilberfolie": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Phillipi Vergoldungslösung": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Feinsilberfolie 0 08mm": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Philico Vergoldung": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Gipskeil": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Kaupo Mold Max T 27": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Wacker Elastosil M4503": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Elastosil M 4503": {
+    "term": "Elastosil M 4503",
+    "canonical": "Elastosil M 4503",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Elastosil M 3501": {
+    "term": "Elastosil M3500",
+    "canonical": "Elastosil M3500",
+    "score": 0.9032,
+    "is_fuzzy": true
+  },
+  "Sika 380": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Palasit 380": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Palasit 385": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silikonkautschuk Elastosil M4503": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silikonkautschuk Elastosil M3500": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Epoxidkunstharz Birisin LS": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Farbpigmente": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Mecosan": {
+    "term": "Mecosan",
+    "canonical": null,
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Gold": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Nedform DC 3481": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Elastosil": {
+    "term": "Elastosil",
+    "canonical": null,
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Normalgips": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Messingdraht": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Elastosil 3500": {
+    "term": "Elastosil M3500",
+    "canonical": "Elastosil M3500",
+    "score": 0.9655,
+    "is_fuzzy": true
+  },
+  "Elastosil 3502": {
+    "term": "Elastosil M3500",
+    "canonical": "Elastosil M3500",
+    "score": 0.8966,
+    "is_fuzzy": true
+  },
+  "Ebasynth EM 1": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silikonkautschuk RTV M532": {
+    "term": "Silikonkautschuk RTV M 532",
+    "canonical": "Silikonkautschuk",
+    "score": 0.9804,
+    "is_fuzzy": true
+  },
+  "Nedform Addition 25": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silberlot": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Pilacre": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Elastosil M 3500": {
+    "term": "Elastosil M3500",
+    "canonical": "Elastosil M3500",
+    "score": 0.9677,
+    "is_fuzzy": true
+  },
+  "LE": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Ebalta Gips": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Palatal P4L 22Z": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silikonkautschuk TRV M 533": {
+    "term": "Silikonkautschuk RTV M 532",
+    "canonical": "Silikonkautschuk",
+    "score": 0.9231,
+    "is_fuzzy": true
+  },
+  "Silikokautschuck": {
+    "term": "Silikonkautschuk",
+    "canonical": "Silikonkautschuk",
+    "score": 0.9375,
+    "is_fuzzy": true
+  },
+  "Gummi": {
+    "term": "Gummi",
+    "canonical": null,
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Schwenkform": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Bluesil3325": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Ebaltak": {
+    "term": "Ebalta",
+    "canonical": "Ebalta AH 100",
+    "score": 0.9231,
+    "is_fuzzy": true
+  },
+  "Araldit MY 158": {
+    "term": "Araldit BY 158",
+    "canonical": "Araldit BY 158",
+    "score": 0.9286,
+    "is_fuzzy": true
+  },
+  "Epoxidharz AH100": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Härter 40": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Härter S12": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Nedsil DC 3481": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Kunstharz AH100": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Blei": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Wacker 4503 3502": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Bisco Double": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Acrylic One": {
+    "term": "Acrylic One",
+    "canonical": "Acrylic One",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Glasgewebe": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Nussbaum": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Bohnerwachs": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silberdraht": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Nedsil Addition transparent 25": {
+    "term": "Nedform Silikon Addition Transparent 25",
+    "canonical": "Nedform Silikon Addition Transparent 25",
+    "score": 0.8696,
+    "is_fuzzy": true
+  },
+  "Plalatal": {
+    "term": "Palatal",
+    "canonical": "Palatal® P 4-01",
+    "score": 0.9333,
+    "is_fuzzy": true
+  },
+  "Penis Material nicht spezifiziert": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Metall": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Revultex MCV2b": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "additionsvernetzender Silikonkautschuk": {
+    "term": "additionsvernetzender Silikonkautschuk",
+    "canonical": "additionsvernetzender Silikonkautschuk",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Akemiausguss": {
+    "term": "Akemiausguss",
+    "canonical": "Polyesterharz",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Silikonkautschuk M 533": {
+    "term": "Silikonkautschuk RTV M 532",
+    "canonical": "Silikonkautschuk",
+    "score": 0.875,
+    "is_fuzzy": true
+  },
+  "Pakatal": {
+    "term": "Palatal",
+    "canonical": "Palatal® P 4-01",
+    "score": 0.8571,
+    "is_fuzzy": true
+  },
+  "Elastosil 4500": {
+    "term": "Elastosil M3500",
+    "canonical": "Elastosil M3500",
+    "score": 0.8966,
+    "is_fuzzy": true
+  },
+  "Ebacyl": {
+    "term": "Ebacryl",
+    "canonical": "Ebacryl",
+    "score": 0.9231,
+    "is_fuzzy": true
+  },
+  "Material nicht genannt": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Araldit AY103": {
+    "term": "Araldit AY 103",
+    "canonical": "Araldit AY 103",
+    "score": 0.963,
+    "is_fuzzy": true
+  },
+  "Köraform 31": {
+    "term": "Köraform K31",
+    "canonical": "Silikonkautschuk",
+    "score": 0.9565,
+    "is_fuzzy": true
+  },
+  "Mold Max 27T": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Elastosil M4503": {
+    "term": "Elastosil M 4503",
+    "canonical": "Elastosil M 4503",
+    "score": 0.9677,
+    "is_fuzzy": true
+  },
+  "Ebacryl": {
+    "term": "Ebacryl",
+    "canonical": "Ebacryl",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Palesit Spachtel": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Nedsil Addition 25 transparent": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Köraform L 28": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Gummilform": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Beil": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Sika": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Kupferdraht": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Nedform Silicone Condensation DC 3481": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Cyanacrylat": {
+    "term": "Cyanacrylat",
+    "canonical": "Cyanacrylat",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Mold Star 30": {
+    "term": "Mold Star 30",
+    "canonical": "Silikonkautschuk",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Rebound 25 Kaupo": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Polyester": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silikonkautschuk RTV 532": {
+    "term": "Silikonkautschuk RTV M 532",
+    "canonical": "Silikonkautschuk",
+    "score": 0.96,
+    "is_fuzzy": true
+  },
+  "Bronzeapplikationen": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "schwarzgefärbtes Akemi": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "RTV M 532": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Messingblech": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silikonkautschuk RTV": {
+    "term": "Silikonkautschuk",
+    "canonical": "Silikonkautschuk",
+    "score": 0.8889,
+    "is_fuzzy": true
+  },
+  "Silikonkautschuk E RTV": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Dantalsilikon": {
+    "term": "Dentalsilikon",
+    "canonical": "Dentalsilikon",
+    "score": 0.9231,
+    "is_fuzzy": true
+  },
+  "Köraform K 31": {
+    "term": "Köraform K31",
+    "canonical": "Silikonkautschuk",
+    "score": 0.96,
+    "is_fuzzy": true
+  },
+  "Almandin": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silikonk": {
+    "term": "Silikon",
+    "canonical": "Silikon Kondensation 20 A+B",
+    "score": 0.9333,
+    "is_fuzzy": true
+  },
+  "Kaupo Rebound 25": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Mold Star 30 Kaupo": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Epoxy": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Elsatosil 4503": {
+    "term": "Elastosil M 4503",
+    "canonical": "Elastosil M 4503",
+    "score": 0.8667,
+    "is_fuzzy": true
+  },
+  "Hobbygips Nr 3": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Wacker Elastosil M 4503": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Lechler Silikon 380 385": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Palesit": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Zinn Bronze Pulver": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Wacker 3501": {
+    "term": "Wacker 3500",
+    "canonical": "Silikonkautschuk",
+    "score": 0.9091,
+    "is_fuzzy": true
+  },
+  "Palatal P 4L 22Z": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Wacker 533 539": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Eibenholz": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Eisen": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Polyesterharz": {
+    "term": "Polyesterharz",
+    "canonical": "Polyesterharz",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Mikrolithfarben": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Paraloid B72": {
+    "term": "Paraloid B72",
+    "canonical": "Paraloid B72",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "3 teilige Außenform": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Formaloseinnenkern": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Wacker Gießmasse 56": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Köraform 28": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Glasfaser": {
+    "term": "Glasfaser",
+    "canonical": "Glasfasergewebe",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Wacker 4501": {
+    "term": "Wacker 4503",
+    "canonical": "Silikonkautschuk",
+    "score": 0.9091,
+    "is_fuzzy": true
+  },
+  "Silikonkautschuk M": {
+    "term": "Silikonkautschuk",
+    "canonical": "Silikonkautschuk",
+    "score": 0.9412,
+    "is_fuzzy": true
+  },
+  "Palatal Bronzepulver": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "glasfaserverstärktes Epoxidharz": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Kaupo Mold Star 30": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Körarform K31": {
+    "term": "Köraform K31",
+    "canonical": "Silikonkautschuk",
+    "score": 0.96,
+    "is_fuzzy": true
+  },
+  "Feinsilberblech": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Ebalta Multidur": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Zinnbronzepulver": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "3M Imprint II Vinyl Polysiloxan": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silikon RTMV": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Dentalsilikon 3M ESPE ImprintII": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Panasil": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Kaupo": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Pelxigum": {
+    "term": "Plexigum",
+    "canonical": "Plexigum",
+    "score": 0.875,
+    "is_fuzzy": true
+  },
+  "A Silikon von Panasil": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Zinnpulver": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silikon RTV 533": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Köraform K 20": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "RTV 533": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Köraform K 32": {
+    "term": "Köraform K31",
+    "canonical": "Silikonkautschuk",
+    "score": 0.88,
+    "is_fuzzy": true
+  },
+  "Polydur L": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "EM": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Mold Max Kaupo": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silikon K 28 2": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Cycoldodekan": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "VeroPureWhite": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "K20": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Palatal P4L 22": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Rhyton": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Paraloid": {
+    "term": "Paraloid",
+    "canonical": null,
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Palesit 380 385": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Formalosekern": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Grünvergoldungslösung": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Araldit XW 103": {
+    "term": "Araldit AY 103",
+    "canonical": "Araldit AY 103",
+    "score": 0.8571,
+    "is_fuzzy": true
+  },
+  "Microlith Farbe": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Köraform K20 K31": {
+    "term": "Köraform K31",
+    "canonical": "Silikonkautschuk",
+    "score": 0.8571,
+    "is_fuzzy": true
+  },
+  "Palatal P4L22": {
+    "term": "Palatal P4FL",
+    "canonical": "Palatal® P 4-01",
+    "score": 0.88,
+    "is_fuzzy": true
+  },
+  "Palestit 390 385 3": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Wacker Silikonkautschuck": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Wacker RTV M 533": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Wacker RTV M 539": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Elastosil 3100": {
+    "term": "Elastosil M3500",
+    "canonical": "Elastosil M3500",
+    "score": 0.8966,
+    "is_fuzzy": true
+  },
+  "Elastosil M 3100": {
+    "term": "Elastosil M3500",
+    "canonical": "Elastosil M3500",
+    "score": 0.9032,
+    "is_fuzzy": true
+  },
+  "Wacker RTV 533": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Wacker RTV 539": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Sika 382": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Sika 385": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Palest 380 385": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Spritzwachs": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "A Silikon 3M Imprint": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Galvanoform": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silikonkautschuk RTV M 523": {
+    "term": "Silikonkautschuk RTV M 532",
+    "canonical": "Silikonkautschuk",
+    "score": 0.9615,
+    "is_fuzzy": true
+  },
+  "Gießmasse 532": {
+    "term": "Gießmasse 56",
+    "canonical": "Gießmasse 56",
+    "score": 0.88,
+    "is_fuzzy": true
+  },
+  "Silikonkautschuk RTV M": {
+    "term": "Silikonkautschuk RTV M 532",
+    "canonical": "Silikonkautschuk",
+    "score": 0.9167,
+    "is_fuzzy": true
+  },
+  "Silberpulver": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Ebalta Exaduro": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Nedsil 25 transparent": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Palatal P4 L 22 Z": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Eisenpulver": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Palesit 371": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Biresin M": {
+    "term": "Biresin",
+    "canonical": "Biresin LS/LM",
+    "score": 0.875,
+    "is_fuzzy": true
+  },
+  "Wacker 3502": {
+    "term": "Wacker 3500",
+    "canonical": "Silikonkautschuk",
+    "score": 0.9091,
+    "is_fuzzy": true
+  },
+  "AH 100 Ebalta": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silikonkautschuk 532": {
+    "term": "Silikonkautschuk",
+    "canonical": "Silikonkautschuk",
+    "score": 0.8889,
+    "is_fuzzy": true
+  },
+  "Revultex MCU 26": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "900er Au Ag Legierung": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Nedsil 25 Transparent": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Horn": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "RTV M 533": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Aerystal Basic": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Aerystal Prima": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Aerystal Thixotrope": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Palatal P4L227": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Technicoll": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Polyesterbronze": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Wacker Elastosil HG H2": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Gießmaße 56": {
+    "term": "Gießmasse 56",
+    "canonical": "Gießmasse 56",
+    "score": 0.8696,
+    "is_fuzzy": true
+  },
+  "Trensenbeschläge Material nicht spezifiziert": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Griffteil Material nicht spezifiziert": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Silikonform": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Allfit": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Paraloid B44": {
+    "term": "Paraloid B44",
+    "canonical": "Paraloid B44",
+    "score": 1.0,
+    "is_fuzzy": false
+  },
+  "Nedform Silikon A": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Acrystalkapsel": {
+    "term": null,
+    "canonical": null,
+    "score": 0.0,
+    "is_fuzzy": false
+  },
+  "Araldit BY158": {
+    "term": "Araldit BY 158",
+    "canonical": "Araldit BY 158",
+    "score": 0.963,
+    "is_fuzzy": true
+  }
+}

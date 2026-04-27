@@ -1,0 +1,1081 @@
+{
+  "C421BF": {
+    "prefLabel": "Lösungsmittel",
+    "altLabels": [
+      "Lösemittel",
+      "Reinigungsmittel"
+    ]
+  },
+  "G34563": {
+    "prefLabel": "Siedegrenzbenzin",
+    "altLabels": [
+      "Reinigungsbenzin",
+      "Waschbenzin",
+      "Terpentinersatz",
+      "Leichtbenzin"
+    ]
+  },
+  "A32B47": {
+    "prefLabel": "Shellsol A",
+    "altLabels": []
+  },
+  "A7B4F9": {
+    "prefLabel": "Shellsol T",
+    "altLabels": []
+  },
+  "DFD1B7": {
+    "prefLabel": "Wasser",
+    "altLabels": []
+  },
+  "B6C1A7": {
+    "prefLabel": "Destilliertes Wasser",
+    "altLabels": []
+  },
+  "BBF7BG": {
+    "prefLabel": "Demineralisiertes Wasser",
+    "altLabels": [
+      "Deionisiertes Wasser",
+      "vollentsalztes Wasser"
+    ]
+  },
+  "D72F3A": {
+    "prefLabel": "Aceton",
+    "altLabels": []
+  },
+  "BBA28A": {
+    "prefLabel": "Ethanol",
+    "altLabels": [
+      "Spiritus",
+      "Ethylalkohol",
+      "Äthanol",
+      "Alkohol"
+    ]
+  },
+  "B77A8F": {
+    "prefLabel": "Ethylacetat",
+    "altLabels": [
+      "Essigsäureethylester",
+      "Ethansäureethylester",
+      "Essigester"
+    ]
+  },
+  "D627B2": {
+    "prefLabel": "Toloul",
+    "altLabels": [
+      "Methylbenzol"
+    ]
+  },
+  "GGD87G": {
+    "prefLabel": "Coloradol",
+    "altLabels": []
+  },
+  "AFC696": {
+    "prefLabel": "2-Butanon",
+    "altLabels": [
+      "MEK",
+      "Methyl Ethyl Keton",
+      "Butanon"
+    ]
+  },
+  "G46243": {
+    "prefLabel": "Propylacetat",
+    "altLabels": [
+      "Essigsäurepropylester"
+    ]
+  },
+  "D347D6": {
+    "prefLabel": "Terpentinöl",
+    "altLabels": [
+      "Balsamterpentinöl"
+    ]
+  },
+  "BDG3D5": {
+    "prefLabel": "Xylol",
+    "altLabels": []
+  },
+  "F87124": {
+    "prefLabel": "Komplexbildner",
+    "altLabels": [
+      "Chelatbildner"
+    ]
+  },
+  "D9F9D8": {
+    "prefLabel": "Ethylendiamintetraessigsäure",
+    "altLabels": [
+      "ETDA"
+    ]
+  },
+  "CC2F8A": {
+    "prefLabel": "Titriplex III",
+    "altLabels": []
+  },
+  "F49B77": {
+    "prefLabel": "Thioharnstoff",
+    "altLabels": []
+  },
+  "ACFF37": {
+    "prefLabel": "Korrosionsinhibitor",
+    "altLabels": []
+  },
+  "B6B615": {
+    "prefLabel": "Benzotriazol",
+    "altLabels": [
+      "BTA"
+    ]
+  },
+  "BADDA1": {
+    "prefLabel": "Tannin",
+    "altLabels": []
+  },
+  "A75619": {
+    "prefLabel": "Natriumnitrit",
+    "altLabels": []
+  },
+  "F845F7": {
+    "prefLabel": "Diethanolamin",
+    "altLabels": []
+  },
+  "B3FCA1": {
+    "prefLabel": "Reduktionsmittel",
+    "altLabels": []
+  },
+  "D4A6D1": {
+    "prefLabel": "Natriumborhydrid",
+    "altLabels": [
+      "NaBH4"
+    ]
+  },
+  "FCA8C9": {
+    "prefLabel": "Natriumthiosulfat",
+    "altLabels": []
+  },
+  "CB3941": {
+    "prefLabel": "Natriumdithionit",
+    "altLabels": []
+  },
+  "B614CD": {
+    "prefLabel": "Natriumsulfit",
+    "altLabels": []
+  },
+  "A7C8CB": {
+    "prefLabel": "Plasma",
+    "altLabels": []
+  },
+  "BB7D84": {
+    "prefLabel": "Stickstoffplasma",
+    "altLabels": []
+  },
+  "C4F616": {
+    "prefLabel": "Argonplasma",
+    "altLabels": []
+  },
+  "CD75GD": {
+    "prefLabel": "Methanplasma",
+    "altLabels": []
+  },
+  "CC687C": {
+    "prefLabel": "Sauerstoffplasma",
+    "altLabels": []
+  },
+  "A2B746": {
+    "prefLabel": "Base",
+    "altLabels": []
+  },
+  "AA8A54": {
+    "prefLabel": "Thiosulfat",
+    "altLabels": []
+  },
+  "A5D92A": {
+    "prefLabel": "Ammoniak",
+    "altLabels": [
+      "NH3"
+    ]
+  },
+  "GG3G4B": {
+    "prefLabel": "Natriumhydroxid",
+    "altLabels": [
+      "NaOH",
+      "Ätznatron",
+      "Natronlauge"
+    ]
+  },
+  "CB2D46": {
+    "prefLabel": "Natriumcarbonat",
+    "altLabels": [
+      "Na2CO3",
+      "Soda",
+      "Waschsoda"
+    ]
+  },
+  "FGF575": {
+    "prefLabel": "Säure",
+    "altLabels": []
+  },
+  "F54686": {
+    "prefLabel": "Ascorbinsäure",
+    "altLabels": []
+  },
+  "D3A484": {
+    "prefLabel": "Oxalsäure",
+    "altLabels": [
+      "C2H2O4",
+      "Kleesäure",
+      "Ethandidicarbonsäure"
+    ]
+  },
+  "G7BADF": {
+    "prefLabel": "Thioglykolsäure",
+    "altLabels": []
+  },
+  "B7395G": {
+    "prefLabel": "Schwefelsäure",
+    "altLabels": [
+      "H2SO4"
+    ]
+  },
+  "GA33BC": {
+    "prefLabel": "Salzsäure",
+    "altLabels": [
+      "HCl"
+    ]
+  },
+  "AA69FB": {
+    "prefLabel": "Ameisensäure",
+    "altLabels": []
+  },
+  "GBC8AC": {
+    "prefLabel": "Zitronensäure",
+    "altLabels": []
+  },
+  "B7B8B6": {
+    "prefLabel": "",
+    "altLabels": [
+      "Klebemittel",
+      "Festigungsmittel",
+      "Bindemittel"
+    ]
+  },
+  "A1D125": {
+    "prefLabel": "synthetisches Polymer",
+    "altLabels": [
+      "Kunststoff",
+      "synthetisches Harz"
+    ]
+  },
+  "CD13GA": {
+    "prefLabel": "Cyclododecan",
+    "altLabels": []
+  },
+  "AF31AG": {
+    "prefLabel": "Epoxidharz",
+    "altLabels": [
+      "Epoxid"
+    ]
+  },
+  "D2D671": {
+    "prefLabel": "Araldite 2020",
+    "altLabels": [
+      "Araldit 20/20"
+    ]
+  },
+  "A57386": {
+    "prefLabel": "Araldit BY 158",
+    "altLabels": []
+  },
+  "DAA17A": {
+    "prefLabel": "RenPaste™ SV/HV 427",
+    "altLabels": [
+      "Araldit SV 426"
+    ]
+  },
+  "D5F7BC": {
+    "prefLabel": "Araldit AY 103",
+    "altLabels": []
+  },
+  "D8B3D6": {
+    "prefLabel": "Araldit XB 260",
+    "altLabels": []
+  },
+  "C3G438": {
+    "prefLabel": "UHU Plus Schnellfest",
+    "altLabels": []
+  },
+  "G12F98": {
+    "prefLabel": "UHU Plus Endfest 300",
+    "altLabels": []
+  },
+  "D38147": {
+    "prefLabel": "Hxtal NYL-1",
+    "altLabels": []
+  },
+  "BB9249": {
+    "prefLabel": "EPO-TEK 301",
+    "altLabels": []
+  },
+  "F5G8DB": {
+    "prefLabel": "Ebalta AH 100",
+    "altLabels": [
+      "AH 100"
+    ]
+  },
+  "A99485": {
+    "prefLabel": "Biresin LS/LM",
+    "altLabels": []
+  },
+  "GFD582": {
+    "prefLabel": "Acrylharz",
+    "altLabels": [
+      "Polyacrylat",
+      "Acrylpolymere"
+    ]
+  },
+  "A14455": {
+    "prefLabel": "Paraloid B72",
+    "altLabels": [
+      "Acryloid B72",
+      "Paraloid B-72"
+    ]
+  },
+  "AFF6GA": {
+    "prefLabel": "Paraloid B44",
+    "altLabels": []
+  },
+  "B8ABD9": {
+    "prefLabel": "Paraloid B48N",
+    "altLabels": []
+  },
+  "B15G98": {
+    "prefLabel": "Kallocryl",
+    "altLabels": []
+  },
+  "G23A9A": {
+    "prefLabel": "Technovit 5071",
+    "altLabels": []
+  },
+  "A64281": {
+    "prefLabel": "Technovit 2000 LC",
+    "altLabels": []
+  },
+  "C77887": {
+    "prefLabel": "Acrystal",
+    "altLabels": []
+  },
+  "B69C57": {
+    "prefLabel": "Acrylic One",
+    "altLabels": []
+  },
+  "CG2863": {
+    "prefLabel": "Ebacryl",
+    "altLabels": []
+  },
+  "C4A859": {
+    "prefLabel": "Plastogen G",
+    "altLabels": [
+      "Plastogen glasklar"
+    ]
+  },
+  "C622FG": {
+    "prefLabel": "Plastogen EP",
+    "altLabels": []
+  },
+  "GBA321": {
+    "prefLabel": "Plexigum",
+    "altLabels": []
+  },
+  "A1C48C": {
+    "prefLabel": "Lascaux 498 HY",
+    "altLabels": []
+  },
+  "D5B73B": {
+    "prefLabel": "Plexisol B 597",
+    "altLabels": []
+  },
+  "D9F783": {
+    "prefLabel": "Cyanacrylat",
+    "altLabels": [
+      "Sekundenkleber",
+      "Cyanoacrylat"
+    ]
+  },
+  "F584FC": {
+    "prefLabel": "Loctite",
+    "altLabels": []
+  },
+  "B572B5": {
+    "prefLabel": "Polyvinylbutyral",
+    "altLabels": [
+      "PVB"
+    ]
+  },
+  "A974A4": {
+    "prefLabel": "Mowital B30H",
+    "altLabels": []
+  },
+  "F97896": {
+    "prefLabel": "Mowital B60H",
+    "altLabels": []
+  },
+  "DF5773": {
+    "prefLabel": "Polyvinylacetat",
+    "altLabels": [
+      "PVAC",
+      "PVA"
+    ]
+  },
+  "A447D9": {
+    "prefLabel": "Mowilith 50",
+    "altLabels": []
+  },
+  "F16511": {
+    "prefLabel": "Mowilith D025",
+    "altLabels": []
+  },
+  "AF8F61": {
+    "prefLabel": "Mowilith DV",
+    "altLabels": []
+  },
+  "A42BD6": {
+    "prefLabel": "Ponal Classic",
+    "altLabels": []
+  },
+  "C838C1": {
+    "prefLabel": "Polyvinylalkohol",
+    "altLabels": [
+      "PVAL"
+    ]
+  },
+  "D41661": {
+    "prefLabel": "Cellulosederivat",
+    "altLabels": []
+  },
+  "A44D5F": {
+    "prefLabel": "Celluloseether",
+    "altLabels": []
+  },
+  "DD4B75": {
+    "prefLabel": "Klucel® G",
+    "altLabels": []
+  },
+  "F84988": {
+    "prefLabel": "Methocel A4C",
+    "altLabels": []
+  },
+  "A9A929": {
+    "prefLabel": "Celluloseester",
+    "altLabels": []
+  },
+  "GC7998": {
+    "prefLabel": "Cellulosenitrat",
+    "altLabels": []
+  },
+  "FD8AG2": {
+    "prefLabel": "Pantarol® Metallschutz Nr. 100",
+    "altLabels": []
+  },
+  "C65F47": {
+    "prefLabel": "Mecosan L-TR",
+    "altLabels": []
+  },
+  "AFC5B7": {
+    "prefLabel": "Mecosan S",
+    "altLabels": []
+  },
+  "GC6999": {
+    "prefLabel": "Zaponlack",
+    "altLabels": []
+  },
+  "A5D2D1": {
+    "prefLabel": "Archäocoll 2000 N",
+    "altLabels": []
+  },
+  "F89522": {
+    "prefLabel": "Polyethylenglycol",
+    "altLabels": [
+      "PEG"
+    ]
+  },
+  "DF633G": {
+    "prefLabel": "Melamin-Formaldehydharz",
+    "altLabels": [
+      "Melaminharz"
+    ]
+  },
+  "BGACD3": {
+    "prefLabel": "Arigal C",
+    "altLabels": []
+  },
+  "D2F2D5": {
+    "prefLabel": "Lyfix DML",
+    "altLabels": []
+  },
+  "FF4767": {
+    "prefLabel": "Lyofix CHN",
+    "altLabels": []
+  },
+  "C4D6G3": {
+    "prefLabel": "Kauramin® Tränkharz 800",
+    "altLabels": [
+      "Kauramin CE5549"
+    ]
+  },
+  "BFB162": {
+    "prefLabel": "Kauramin CE 5549",
+    "altLabels": []
+  },
+  "B6CAB5": {
+    "prefLabel": "Kauramin® Tränkharz 801",
+    "altLabels": []
+  },
+  "F8A93F": {
+    "prefLabel": "Polyesterharz",
+    "altLabels": [
+      "Akemiausguss"
+    ]
+  },
+  "DAC425": {
+    "prefLabel": "Akemi Marmorkitt 1000",
+    "altLabels": []
+  },
+  "D39264": {
+    "prefLabel": "Palatal® P 4-01",
+    "altLabels": [
+      "Palatal 927",
+      "Palatal P4",
+      "Palatal P4FL",
+      "Palatal P4 FL"
+    ]
+  },
+  "A3G356": {
+    "prefLabel": "Polyurethan",
+    "altLabels": [
+      "PU",
+      "PUR"
+    ]
+  },
+  "AG2965": {
+    "prefLabel": "natürliches Polymer",
+    "altLabels": [
+      "Naturharz"
+    ]
+  },
+  "C176FC": {
+    "prefLabel": "Schellack",
+    "altLabels": []
+  },
+  "GD86C1": {
+    "prefLabel": "Proteinleim",
+    "altLabels": []
+  },
+  "FA91B1": {
+    "prefLabel": "Glutinleim",
+    "altLabels": [
+      "Kollagen",
+      "Tierleim"
+    ]
+  },
+  "F5BDAB": {
+    "prefLabel": "Kaseinleim",
+    "altLabels": [
+      "Casein"
+    ]
+  },
+  "BA71DA": {
+    "prefLabel": "Stärkeleim",
+    "altLabels": [
+      "Stärkeklebstoff"
+    ]
+  },
+  "C4AG61": {
+    "prefLabel": "Cellulose",
+    "altLabels": []
+  },
+  "C143C4": {
+    "prefLabel": "Dextrinleim",
+    "altLabels": [
+      "Dextrin"
+    ]
+  },
+  "G379BF": {
+    "prefLabel": "Gummi arabicum",
+    "altLabels": []
+  },
+  "GC7994": {
+    "prefLabel": "Kanadabalsam",
+    "altLabels": [
+      "Canadabalsam"
+    ]
+  },
+  "D769C3": {
+    "prefLabel": "Dammarharz",
+    "altLabels": []
+  },
+  "B2F4F2": {
+    "prefLabel": "Mastix",
+    "altLabels": []
+  },
+  "FBFFF5": {
+    "prefLabel": "",
+    "altLabels": [
+      "Abformmaterial",
+      "Ergänzungsmaterial"
+    ]
+  },
+  "A44BG6": {
+    "prefLabel": "Silikonkautschuk",
+    "altLabels": [
+      "Wacker 4503",
+      "Wacker 533",
+      "Wacker 539",
+      "Nedsil 20",
+      "Nedsil 25",
+      "Wacker Elastosil",
+      "Nedsil Addition 25",
+      "Mold Star 30",
+      "Köraform K31",
+      "Wacker 3500",
+      "Bluesil CATA 6h",
+      "Silikonkautschuk RTV M 532",
+      "Köraform"
+    ]
+  },
+  "DA841D": {
+    "prefLabel": "additionsvernetzender Silikonkautschuk",
+    "altLabels": []
+  },
+  "C76568": {
+    "prefLabel": "Smooth On Rebound 25",
+    "altLabels": []
+  },
+  "AF6D7D": {
+    "prefLabel": "Smooth On Mold Star 30",
+    "altLabels": []
+  },
+  "GCDG5D": {
+    "prefLabel": "Nedform Silikon Addition Transparent 25",
+    "altLabels": []
+  },
+  "C5G53A": {
+    "prefLabel": "Dentalsilikon",
+    "altLabels": []
+  },
+  "GD9CA3": {
+    "prefLabel": "kondensationsvernetzender Silikonkautschuk",
+    "altLabels": []
+  },
+  "A6CA1C": {
+    "prefLabel": "Elastosil M 4503",
+    "altLabels": []
+  },
+  "DB5G7D": {
+    "prefLabel": "Elastosil M4514",
+    "altLabels": []
+  },
+  "C9C7C7": {
+    "prefLabel": "Elastosil M3500",
+    "altLabels": []
+  },
+  "A8GFCC": {
+    "prefLabel": "Bluesil RTV 3325",
+    "altLabels": [
+      "Rhodorsil RTV 3325"
+    ]
+  },
+  "AC1C85": {
+    "prefLabel": "Silikon Kondensation 20 A+B",
+    "altLabels": [
+      "Nedsil 20 TLV"
+    ]
+  },
+  "D7A4BC": {
+    "prefLabel": "Fett",
+    "altLabels": []
+  },
+  "D81175": {
+    "prefLabel": "Vaseline",
+    "altLabels": []
+  },
+  "AF1328": {
+    "prefLabel": "Stearin",
+    "altLabels": []
+  },
+  "DG8FG3": {
+    "prefLabel": "Modelliermasse",
+    "altLabels": []
+  },
+  "CB4G84": {
+    "prefLabel": "Wachs",
+    "altLabels": []
+  },
+  "C9AFG9": {
+    "prefLabel": "Mikrokristallines Wachs",
+    "altLabels": []
+  },
+  "F6344G": {
+    "prefLabel": "Cosmoloid H80",
+    "altLabels": []
+  },
+  "F777B3": {
+    "prefLabel": "Bienenwachs",
+    "altLabels": []
+  },
+  "A8245D": {
+    "prefLabel": "Ton <Restaurierungsmaterial>",
+    "altLabels": []
+  },
+  "A2B583": {
+    "prefLabel": "Plastilin",
+    "altLabels": []
+  },
+  "GD5FG6": {
+    "prefLabel": "Gips",
+    "altLabels": []
+  },
+  "CD784B": {
+    "prefLabel": "Alabaster Modellgips",
+    "altLabels": []
+  },
+  "C35AG4": {
+    "prefLabel": "Exaduro Gips",
+    "altLabels": [
+      "⍺-Gips"
+    ]
+  },
+  "A3D23D": {
+    "prefLabel": "Moltofill",
+    "altLabels": []
+  },
+  "D24653": {
+    "prefLabel": "Keramiplast®",
+    "altLabels": []
+  },
+  "D2G12A": {
+    "prefLabel": "Naturkautschuk",
+    "altLabels": [
+      "Latex",
+      "Gummi elasticum"
+    ]
+  },
+  "DFDG2A": {
+    "prefLabel": "Givul MR",
+    "altLabels": []
+  },
+  "C97B35": {
+    "prefLabel": "Revultex",
+    "altLabels": []
+  },
+  "BGGCA4": {
+    "prefLabel": "Verstärkungsfaser",
+    "altLabels": []
+  },
+  "F61BGA": {
+    "prefLabel": "Glasfasergewebe",
+    "altLabels": [
+      "Glasfaser"
+    ]
+  },
+  "A8272G": {
+    "prefLabel": "Japanpapier",
+    "altLabels": []
+  },
+  "CD477D": {
+    "prefLabel": "Kohlefaser",
+    "altLabels": [
+      "Carbonfaser",
+      "Kohlenstofffaser"
+    ]
+  },
+  "FGBB8G": {
+    "prefLabel": "Naturseide",
+    "altLabels": []
+  },
+  "GF1639": {
+    "prefLabel": "Goldschlägerhaut",
+    "altLabels": []
+  },
+  "BB78D2": {
+    "prefLabel": "Füllstoff",
+    "altLabels": []
+  },
+  "B9D357": {
+    "prefLabel": "Hohlglaskügelchen",
+    "altLabels": [
+      "Mikro-Hohlglaskügelchen"
+    ]
+  },
+  "FC6F82": {
+    "prefLabel": "Graphit",
+    "altLabels": []
+  },
+  "C1BBFB": {
+    "prefLabel": "Metallpulver",
+    "altLabels": []
+  },
+  "BFB3B9": {
+    "prefLabel": "Talkum",
+    "altLabels": []
+  },
+  "DA86F8": {
+    "prefLabel": "pyrogene Kieselsäure",
+    "altLabels": [
+      "Pyrogenes Siliziumdioxid",
+      "Aerosil",
+      "amorphe Kieselsäure"
+    ]
+  },
+  "GGFD3F": {
+    "prefLabel": "Aerosil",
+    "altLabels": []
+  },
+  "D38D51": {
+    "prefLabel": "HDK",
+    "altLabels": []
+  },
+  "A17G33": {
+    "prefLabel": "Holzmehl",
+    "altLabels": []
+  },
+  "G2G253": {
+    "prefLabel": "Kreide",
+    "altLabels": []
+  },
+  "CCCC7G": {
+    "prefLabel": "Öl",
+    "altLabels": []
+  },
+  "G44C1A": {
+    "prefLabel": "Leinöl",
+    "altLabels": []
+  },
+  "A28B4D": {
+    "prefLabel": "Auro Naturharzölimpregniergrund Nr. 121",
+    "altLabels": [
+      "Auro Öl",
+      "Holzöl"
+    ]
+  },
+  "F3DB41": {
+    "prefLabel": "Auro Hartöl Nr. 126",
+    "altLabels": [
+      "Holzöl"
+    ]
+  },
+  "AFD671": {
+    "prefLabel": "Farbstoff",
+    "altLabels": [
+      "farbgebendes Material"
+    ]
+  },
+  "F64B9C": {
+    "prefLabel": "Pigment",
+    "altLabels": []
+  },
+  "G5733B": {
+    "prefLabel": "Dispersionsfarbe",
+    "altLabels": []
+  },
+  "C632FD": {
+    "prefLabel": "Acrylfarbe",
+    "altLabels": []
+  },
+  "C9GD44": {
+    "prefLabel": "Vollton-/Abtönfarbe",
+    "altLabels": []
+  },
+  "G5G1DC": {
+    "prefLabel": "Ölfarbe",
+    "altLabels": []
+  },
+  "CFD9GG": {
+    "prefLabel": "wasservermalbare Ölfarbe",
+    "altLabels": [
+      "wasserlösliche Ölfarbe"
+    ]
+  },
+  "D733D1": {
+    "prefLabel": "terpentinvermalbare Ölfarbe",
+    "altLabels": [
+      "terpentinlösliche Ölfarbe"
+    ]
+  },
+  "F49579": {
+    "prefLabel": "Blattgold",
+    "altLabels": []
+  },
+  "C1G6C8": {
+    "prefLabel": "Blattsilber",
+    "altLabels": []
+  },
+  "DBAD15": {
+    "prefLabel": "Schlagmetall",
+    "altLabels": []
+  },
+  "ADD53A": {
+    "prefLabel": "Strahlmittel",
+    "altLabels": [
+      "Strahlgut",
+      "Feinstrahlmittel"
+    ]
+  },
+  "DF9GCF": {
+    "prefLabel": "Edelkorund",
+    "altLabels": []
+  },
+  "FGB66B": {
+    "prefLabel": "Glasperlen",
+    "altLabels": []
+  },
+  "B71F12": {
+    "prefLabel": "Walnussschalenganulat",
+    "altLabels": []
+  },
+  "D8C292": {
+    "prefLabel": "Kunststoffgranulat",
+    "altLabels": []
+  },
+  "D9G356": {
+    "prefLabel": "",
+    "altLabels": []
+  },
+  "AB778F": {
+    "prefLabel": "Draht",
+    "altLabels": []
+  },
+  "DD3858": {
+    "prefLabel": "Acrylglas",
+    "altLabels": [
+      "Plexiglas"
+    ]
+  },
+  "CBBF13": {
+    "prefLabel": "Styrodur",
+    "altLabels": [
+      "extrudiertes Polystyrol"
+    ]
+  },
+  "CCB66C": {
+    "prefLabel": "Styropor",
+    "altLabels": []
+  },
+  "BB8D78": {
+    "prefLabel": "Polycarbonat",
+    "altLabels": []
+  },
+  "A7824C": {
+    "prefLabel": "Makrolon",
+    "altLabels": []
+  },
+  "F91427": {
+    "prefLabel": "Polyethylen-Schaum",
+    "altLabels": []
+  },
+  "GA1687": {
+    "prefLabel": "Ethafoam",
+    "altLabels": []
+  },
+  "A93F6C": {
+    "prefLabel": "Plastazote",
+    "altLabels": []
+  },
+  "A33F4B": {
+    "prefLabel": "Seidenpapier",
+    "altLabels": []
+  },
+  "DAG754": {
+    "prefLabel": "Kartonage",
+    "altLabels": []
+  },
+  "F432G4": {
+    "prefLabel": "Tyvek",
+    "altLabels": []
+  },
+  "F8ADGD": {
+    "prefLabel": "Folie",
+    "altLabels": []
+  },
+  "F67D14": {
+    "prefLabel": "Aluminiumverbundfolie",
+    "altLabels": []
+  },
+  "G2DA3A": {
+    "prefLabel": "Aluminiumfolie",
+    "altLabels": []
+  },
+  "F8G977": {
+    "prefLabel": "Zinnfolie",
+    "altLabels": []
+  },
+  "B6F5BG": {
+    "prefLabel": "PE-Folie",
+    "altLabels": []
+  },
+  "GDB246": {
+    "prefLabel": "Adsorbens",
+    "altLabels": [
+      "Adsorptionsmittel"
+    ]
+  },
+  "C38B35": {
+    "prefLabel": "Trockenmittel",
+    "altLabels": []
+  },
+  "A8B27G": {
+    "prefLabel": "Silicagel",
+    "altLabels": []
+  },
+  "B33968": {
+    "prefLabel": "Molekularsieb",
+    "altLabels": [
+      "Molsieb"
+    ]
+  },
+  "F443FD": {
+    "prefLabel": "Schadstoffabsorber",
+    "altLabels": []
+  },
+  "C1DG79": {
+    "prefLabel": "Aktivkohlegewebe",
+    "altLabels": [
+      "Kohlevlies"
+    ]
+  },
+  "BFCF37": {
+    "prefLabel": "RP Sauerstoffabsorber",
+    "altLabels": []
+  },
+  "D4FC62": {
+    "prefLabel": "RP-K Sauerstoffabsober",
+    "altLabels": []
+  },
+  "BG5FG6": {
+    "prefLabel": "RP-A Sauerstoffabsober",
+    "altLabels": []
+  },
+  "A44BG7": {
+    "prefLabel": "Formalose",
+    "altLabels": []
+  },
+  "Gips": {
+    "prefLabel": "Hartgips",
+    "altLabels": [
+      "Almod"
+    ]
+  },
+  "D2D672": {
+    "prefLabel": "Araldit M CY 212",
+    "altLabels": [
+      "Araldit XW 396"
+    ]
+  },
+  "F8A93F9": {
+    "prefLabel": "Kunstharz",
+    "altLabels": []
+  },
+  "F8A93F0": {
+    "prefLabel": "Kupfer",
+    "altLabels": []
+  },
+  "F8A93F8": {
+    "prefLabel": "Gießmasse 56",
+    "altLabels": []
+  }
+}

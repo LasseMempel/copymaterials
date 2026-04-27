@@ -638,359 +638,374 @@
 636,A1B449,Ausspülung,,C6A532
 637,D66263,elektrochemische Entsalzung,,C6A532
 638,F72743,Plasmabehandlung,,G98FD4
-639,DA9CGG,Festigung,Festigen|Sicherung|Stabilisierung,G98FD4
-640,B26D29,temporäre Stabilisierung,temporäre Festigung,DA9CGG
+639,DA9CGG,Festigung,Festigen|Sicherung|innere Stabilisierung,G98FD4
+640,B26D29,temporäre Stabilisierung,temporäre Verstärkung,A31C7C
 641,A9FF5A,Tränkung,,DA9CGG
 642,C17A3G,Badtränkung,,A9FF5A
 643,A9D149,Vacuumtränkung,Niederdrucktränkung,C17A3G
 644,CD536F,Pinseltränkung,,A9FF5A
 645,G3368F,Pipettentränkung,,A9FF5A
 646,BFA1CC,Injektion,,A9FF5A
-647,A31C7C,Verstärkung,,DA9CGG
+647,A31C7C,Verstärkung,äußere Stabilisierung,DA9CGG
 648,C7427F,Laminierung (Konservierungsmethode),Hinterklebung,A31C7C
-649,D2D988,Trägerbau,,A31C7C
-650,GF41DG,Schutzüberzug aufbringen,Überzug aufbringen| überziehen,G98FD4
-651,AF1F5C,Trocknung,,G98FD4
-652,A44FD4,Gefriertrocknung,Sublimationstrocknung| Lyophilisierung| Lyophilisation,AF1F5C
-653,C79561,Restaurierung,Restaurierungsmethode| Restaurierungsmaßnahme,F37GBB
-654,CDD613,Reinigung,Reinigen,C79561
-655,FF8792,Trockenreinigung,trockene Reinigung| mechanische Reinigung,CDD613
-656,C3733A,Feuchtreinigung,feuchte Reinigung,CDD613
-657,A194CF,Nassreinigung,Spülung|Auswaschung| nasse Reinigung,CDD613
-658,G814D2,Freilegung,Freilegen,C79561
-659,A6A248,maschinelle Freilegung,,G814D2
-660,G3GB59,manuelle Freilegung,,G814D2
-661,G8A626,nasschemische Freilegung,,G814D2
-662,A13CD1,Klebung,Kleben|Fügung|Babbe,C79561
-663,F589G5,Infiltrationsklebung,,A13CD1
-664,AD143A,Aufbaumethode,,A13CD1
-665,F2BDGC,punktuelle Heftung,,A13CD1
-666,A24C1D,temporäre Fixierung,provisorische Fixierung| temporäre Montage,A13CD1
-667,CGC619,Ergänzung (Restaurierungsmethode),Ergänzen,C79561
-668,GAD222,Einfügung,,CGC619
-669,CBDC4A,Manschettenergänzung,,CGC619
-670,DAA82A,einseitige Manschettenergänzung,,CBDC4A
-671,D152G6,beidseitige Manschettenergänzung,,CBDC4A
-672,A6F2C7,Tonkernergänzung,,CGC619
-673,BD119A,Retusche,Kolorieren|Färben,CGC619
-674,D865C3,Überarbeitung,Rerestaurierung,C79561
-675,F57A2A,temporäre Stabilisierung entfernt,,D865C3
-676,DGF99C,Blockbergung aufgelöst,Blockauflösung| Blockbergung ausgeräumt,D865C3
-677,C6C3CF,frühere Restaurierungsmaterialien entfernt,,D865C3
-678,CA59C2,Klebungen entfernt,,C6C3CF
-679,B2642A,Oberflächenbeschichtungen entfernt,,C6C3CF
-680,FGBB54,Ergänzungsmaterialien entfernt,,C6C3CF
-681,C364G1,Konservierungs- und Restaurierungsmaterialien,,CFGDA3
-682,C421BF,Lösungsmittel,Lösemittel|Reinigungsmittel,C364G1
-683,G34563,Siedegrenzbenzin,Reinigungsbenzin| Waschbenzin| Terpentinersatz| Leichtbenzin,C421BF
-684,A32B47,Shellsol A,,G34563
-685,A7B4F9,Shellsol T,,G34563
-686,DFD1B7,Wasser,,C421BF
-687,B6C1A7,Destilliertes Wasser,,DFD1B7
-688,BBF7BG,Demineralisiertes Wasser ,Deionisiertes Wasser| vollentsalztes Wasser,DFD1B7
-689,D72F3A,Aceton,,C421BF
-690,BBA28A,Ethanol,Spiritus| Ethylalkohol| Äthanol| Alkohol,C421BF
-691,B77A8F,Ethylacetat,Essigsäureethylester| Ethansäureethylester| Essigester,C421BF
-692,D627B2,Toloul,Methylbenzol,C421BF
-693,GGD87G,Coloradol,,C421BF
-694,AFC696,2-Butanon,MEK| Methyl Ethyl Keton| Butanon,C421BF
-695,G46243,Propylacetat,Essigsäurepropylester,C421BF
-696,D347D6,Terpentinöl,Balsamterpentinöl,C421BF
-697,BDG3D5,Xylol,,C421BF
-698,F87124,Komplexbildner,Chelatbildner,C364G1
-699,D9F9D8,Ethylendiamintetraessigsäure,ETDA,F87124
-700,CC2F8A,Titriplex III,,D9F9D8
-701,F49B77,Thioharnstoff,,F87124
-702,ACFF37,Korrosionsinhibitor,,C364G1
-703,B6B615,Benzotriazol,BTA,ACFF37
-704,BADDA1,Tannin,,ACFF37
-705,A75619,Natriumnitrit,,ACFF37
-706,F845F7,Diethanolamin,,ACFF37
-707,B3FCA1,Reduktionsmittel,,C364G1
-708,D4A6D1,Natriumborhydrid,NaBH4,B3FCA1
-709,FCA8C9,Natriumthiosulfat,,B3FCA1
-710,CB3941,Natriumdithionit,,B3FCA1
-711,B614CD,Natriumsulfit,,B3FCA1
-712,A7C8CB,Plasma,,B3FCA1
-713,BB7D84,Stickstoffplasma,,A7C8CB
-714,C4F616,Argonplasma,,A7C8CB
-715,CD75GD,Methanplasma,,A7C8CB
-716,CC687C,Sauerstoffplasma,,A7C8CB
-717,A2B746,Base,,C364G1
-718,AA8A54,Thiosulfat,,A2B746
-719,A5D92A,Ammoniak,NH3,A2B746
-720,GG3G4B,Natriumhydroxid,NaOH| Ätznatron| Natronlauge,A2B746
-721,CB2D46,Natriumcarbonat,Na2CO3| Soda| Waschsoda,A2B746
-722,FGF575,Säure,,C364G1
-723,F54686,Ascorbinsäure,,FGF575
-724,D3A484,Oxalsäure,C2H2O4| Kleesäure| Ethandidicarbonsäure,FGF575
-725,G7BADF,Thioglykolsäure,,FGF575
-726,B7395G,Schwefelsäure,H2SO4,FGF575
-727,GA33BC,Salzsäure,HCl,FGF575
-728,AA69FB,Ameisensäure,,FGF575
-729,GBC8AC,Zitronensäure,,FGF575
-730,B7B8B6,[Adhäsivstoff],Klebemittel|Festigungsmittel| Bindemittel,C364G1
-731,A1D125,synthetisches Polymer,Kunststoff| synthetisches Harz,B7B8B6
-732,CD13GA,Cyclododecan,,A1D125
-733,AF31AG,Epoxidharz,,A1D125
-734,D2D671,Araldite 2020,Araldit 20/20,AF31AG
-735,A57386,Araldit BY 158,,AF31AG
-736,DAA17A,RenPaste™ SV/HV 427,Araldit SV 426,AF31AG
-737,D5F7BC,Araldit AY 103,,AF31AG
-738,D8B3D6,Araldit XB 260,,AF31AG
-739,C3G438,UHU Plus Schnellfest,,AF31AG
-740,G12F98,UHU Plus Endfest 300,,AF31AG
-741,D38147,Hxtal NYL-1,,AF31AG
-742,BB9249,EPO-TEK 301,,AF31AG
-743,F5G8DB,Ebalta AH 100,AH 100,AF31AG
-744,A99485,Biresin LS/LM,,AF31AG
-745,GFD582,Acrylharz,Polyacrylat| Acrylpolymere,A1D125
-746,A14455,Paraloid B72,Acryloid B72| Paraloid B-72,GFD582
-747,AFF6GA,Paraloid B44,,GFD582
-748,B8ABD9,Paraloid B48N,,GFD582
-749,B15G98,Kallocryl,,GFD582
-750,G23A9A,Technovit 5071,,GFD582
-751,A64281,Technovit 2000 LC,,GFD582
-752,C77887,Acrystal,,GFD582
-753,B69C57,Acrylic One,,GFD582
-754,CG2863,Ebacryl,,GFD582
-755,C4A859,Plastogen G,,GFD582
-756,C622FG,Plastogen EP,,GFD582
-757,GBA321,Plexigum,,GFD582
-758,A1C48C,Lascaux 498 HY,,GFD582
-759,D5B73B,Plexisol B 597,,GFD582
-760,D9F783,Cyanacrylat,Sekundenkleber| Cyanoacrylat,GFD582
-761,F584FC,Loctite,,D9F783
-762,B572B5,Polyvinylbutyral,PVB,A1D125
-763,A974A4,Mowital B30H,,B572B5
-764,F97896,Mowital B60H,,B572B5
-765,DF5773,Polyvinylacetat,PVAC| PVA,A1D125
-766,A447D9,Mowilith 50,,DF5773
-767,F16511,Mowilith D025,,DF5773
-768,AF8F61,Mowilith DV,,DF5773
-769,A42BD6,Ponal Classic,,DF5773
-770,C838C1,Polyvinylalkohol,PVAL,A1D125
-771,D41661,Cellulosederivat,,A1D125
-772,A44D5F,Celluloseether,,D41661
-773,DD4B75,Klucel® G,,A44D5F
-774,F84988,Methocel A4C,,A44D5F
-775,A9A929,Celluloseester,,D41661
-776,GC7998,Cellulosenitrat,,A9A929
-777,FD8AG2,Pantarol® Metallschutz Nr. 100,,GC7998
-778,C65F47,Mecosan L-TR,,GC7998
-779,GC6999,Zaponlack,,GC7998
-780,A5D2D1,Archäocoll 2000 N,,GC7998
-781,F89522,Polyethylenglycol,PEG,A1D125
-782,DF633G,Melamin-Formaldehydharz,Melaminharz,A1D125
-783,BGACD3,Arigal C,,DF633G
-784,D2F2D5,Lyfix DML,,DF633G
-785,FF4767,Lyofix CHN,,DF633G
-786,C4D6G3,Kauramin® Tränkharz 800,Kauramin CE5549,DF633G
-787,BFB162,Kauramin CE 5549,,DF633G
-788,B6CAB5,Kauramin® Tränkharz 801,,DF633G
-789,F8A93F,Polyesterharz,,A1D125
-790,DAC425,Akemi Marmorkitt 1000,,F8A93F
-791,D39264,Palatal® P 4-01,,F8A93F
-792,A3G356,Polyurethan,PU| PUR,A1D125
-793,AG2965,natürliches Polymer,Naturharz,B7B8B6
-794,C176FC,Schellack,,AG2965
-795,GD86C1,Proteinleim,,C176FC
-796,FA91B1,Glutinleim,Kollagen| Tierleim,GD86C1
-797,F5BDAB,Kaseinleim,Casein,GD86C1
-798,BA71DA,Stärkeleim,Stärkeklebstoff,C176FC
-799,C4AG61,Cellulose,,C176FC
-800,C143C4,Dextrinleim,Dextrin,C176FC
-801,G379BF,Gummi arabicum,,C176FC
-802,GC7994,Kanadabalsam,Canadabalsam,C176FC
-803,D769C3,Dammarharz,,C176FC
-804,B2F4F2,Mastix,,C176FC
-805,FBFFF5,[Abform- und Ergänzungsmaterial],Abformmaterial| Ergänzungsmaterial,C364G1
-806,A44BG6,Silikonkautschuk,,FBFFF5
-807,DA841D,additionsvernetzender Silikonkautschuk,,A44BG6
-808,C76568,Smooth On Rebound 25,,DA841D
-809,AF6D7D,Smooth On Mold Star 30,,DA841D
-810,GCDG5D,Nedform Silikon Addition Transparent 25,,DA841D
-811,C5G53A,Dentalsilikon,,DA841D
-812,GD9CA3,kondensationsvernetzender Silikonkautschuk,,A44BG6
-813,A6CA1C,Elastosil M 4503,,GD9CA3
-814,DB5G7D,Elastosil M4514,,GD9CA3
-815,C9C7C7,Elastosil M3500,,GD9CA3
-816,A8GFCC,Bluesil RTV 3325,Rhodorsil RTV 3325,GD9CA3
-817,AC1C85,Silikon Kondensation 20 A+B,Nedsil 20 TLV ,GD9CA3
-818,D7A4BC,Fett,,FBFFF5
-819,D81175,Vaseline,,D7A4BC
-820,AF1328,Stearin,,D7A4BC
-821,DG8FG3,Modelliermasse,,FBFFF5
-822,CB4G84,Wachs,,DG8FG3
-823,C9AFG9,Mikrokristallines Wachs,,CB4G84
-824,F6344G,Cosmoloid H80,,C9AFG9
-825,A8245D,Ton <Restaurierungsmaterial>,,DG8FG3
-826,A2B583,Plastilin,,DG8FG3
-827,GD5FG6,Gips (Restaurierungsmaterial),,DG8FG3
-828,CD784B,Alabaster Modellgips,,GD5FG6
-829,C35AG4,Exaduro Gips,⍺-Gips,GD5FG6
-830,A3D23D,Moltofill,,GD5FG6
-831,D24653,Keramiplast®,,GD5FG6
-832,D2G12A,Naturkautschuk,Latex| Gummi elasticum,FBFFF5
-833,DFDG2A,Givul MR,,D2G12A
-834,C97B35,Revultex,,D2G12A
-835,BGGCA4,Verstärkungsfaser,,C364G1
-836,F61BGA,Glasfasergewebe,Glasfaser,BGGCA4
-837,A8272G,Japanpapier,,BGGCA4
-838,CD477D,Kohlefaser,Carbonfaser|Kohlenstofffaser,BGGCA4
-839,FGBB8G,Naturseide,,BGGCA4
-840,GF1639,Goldschlägerhaut,,BGGCA4
-841,BB78D2,Füllstoff,,C364G1
-842,B9D357,Hohlglaskügelchen,Mikro-Hohlglaskügelchen,BB78D2
-843,FC6F82,Graphit,,BB78D2
-844,C1BBFB,Metallpulver,,BB78D2
-845,BFB3B9,Talkum,,BB78D2
-846,DA86F8,pyrogene Kieselsäure,Pyrogenes Siliziumdioxid| Aerosil| amorphe Kieselsäure,BB78D2
-847,GGFD3F,Aerosil,,DA86F8
-848,D38D51,HDK,,DA86F8
-849,A17G33,Holzmehl,,BB78D2
-850,G2G253,Kreide,,BB78D2
-851,CCCC7G,Öl,,C364G1
-852,G44C1A,Leinöl,,CCCC7G
-853,A28B4D,Auro Naturharzölimpregniergrund Nr. 121,Auro Öl| Holzöl,CCCC7G
-854,F3DB41,Auro Hartöl Nr. 126,Holzöl,CCCC7G
-855,AFD671,Farbstoff,farbgebendes Material,C364G1
-856,F64B9C,Pigment,,AFD671
-857,G5733B,Dispersionsfarbe,,AFD671
-858,C632FD,Acrylfarbe,,G5733B
-859,C9GD44,Vollton-/Abtönfarbe,,G5733B
-860,G5G1DC,Ölfarbe,,AFD671
-861,F49579,Blattgold,,AFD671
-862,C1G6C8,Blattsilber,,AFD671
-863,DBAD15,Schlagmetall,,AFD671
-864,ADD53A,Strahlmittel,Strahlgut| Feinstrahlmittel,C364G1
-865,DF9GCF,Edelkorund,,ADD53A
-866,FGB66B,Glasperlen,,ADD53A
-867,B71F12,Walnussschalenganulat,,ADD53A
-868,D8C292,Kunststoffgranulat,,ADD53A
-869,D9G356,[Stütz- und Verpackungsmaterial],,C364G1
-870,DD3858,Acrylglas,Plexiglas,D9G356
-871,CBBF13,Styrodur,extrudiertes Polystyrol ,D9G356
-872,CCB66C,Styropor,,D9G356
-873,BB8D78,Polycarbonat,,D9G356
-874,A7824C,Makrolon,,BB8D78
-875,F91427,Polyethylen-Schaum,,D9G356
-876,GA1687,Ethafoam,,F91427
-877,A93F6C,Plastazote,,F91427
-878,A33F4B,Seidenpapier,,D9G356
-879,DAG754,Kartonage,,D9G356
-880,F432G4,Tyvek,,D9G356
-881,F8ADGD,Folie,,D9G356
-882,F67D14,Aluminiumverbundfolie,,F8ADGD
-883,G2DA3A,Aluminiumfolie,,F8ADGD
-884,F8G977,Zinnfolie,,F8ADGD
-885,B6F5BG,PE-Folie,,F8ADGD
-886,GDB246,Adsorbens,Adsorptionsmittel,D9G356
-887,C38B35,Trockenmittel,,GDB246
-888,A8B27G,Silicagel,,C38B35
-889,B33968,Molekularsieb,Molsieb,C38B35
-890,F443FD,Schadstoffabsorber,,GDB246
-891,C1DG79,Aktivkohlegewebe,Kohlevlies,F443FD
-892,BFCF37,RP Sauerstoffabsorber,,F443FD
-893,D4FC62,RP-K Sauerstoffabsober,,BFCF37
-894,BG5FG6,RP-A Sauerstoffabsober,,BFCF37
-895,C93638,"Konservierungs- und Restaurierungswerkzeuge
+649,BC15BD,Unterfütterung,Verfüllung| Hinterfütterung,A31C7C
+650,D2D988,Trägerbau,,A31C7C
+651,GF41DG,Schutzüberzug aufbringen,Überzug aufbringen| überziehen,G98FD4
+652,AF1F5C,Trocknung,,G98FD4
+653,A44FD4,Gefriertrocknung,Sublimationstrocknung| Lyophilisierung| Lyophilisation,AF1F5C
+654,C79561,Restaurierung,Restaurierungsmethode| Restaurierungsmaßnahme,F37GBB
+655,CDD613,Reinigung,Reinigen,C79561
+656,FF8792,Trockenreinigung,trockene Reinigung| mechanische Reinigung,CDD613
+657,C3733A,Feuchtreinigung,feuchte Reinigung,CDD613
+658,A194CF,Nassreinigung,Spülung|Auswaschung| nasse Reinigung,CDD613
+659,G814D2,Freilegung,Freilegen,C79561
+660,A6A248,maschinelle Freilegung,,G814D2
+661,G3GB59,manuelle Freilegung,,G814D2
+662,G8A626,nasschemische Freilegung,,G814D2
+663,A13CD1,Klebung,Kleben|Fügung|Babbe,C79561
+664,F589G5,Infiltrationsklebung,,A13CD1
+665,AD143A,Aufbaumethode,,A13CD1
+666,F2BDGC,punktuelle Heftung,,A13CD1
+667,A24C1D,temporäre Fixierung,provisorische Fixierung| temporäre Montage,A13CD1
+668,CGC619,Ergänzung (Restaurierungsmethode),Ergänzen,C79561
+669,GAD222,Einfügung,,CGC619
+670,CBDC4A,Manschettenergänzung,,CGC619
+671,DAA82A,einseitige Manschettenergänzung,,CBDC4A
+672,D152G6,beidseitige Manschettenergänzung,,CBDC4A
+673,A6F2C7,Tonkernergänzung,,CGC619
+674,BD119A,Retusche,Kolorieren|Färben,CGC619
+675,FDD491,Formkorrektur,,C79561
+676,G41443,Glätten (Restaurierungsmethode),Glättung (Restaurierungsmethode),FDD491
+677,A253DB,Richten (Restaurierungsmethode),Richtung (Restaurierungsmethode),FDD491
+678,D865C3,Überarbeitung,Rerestaurierung,C79561
+679,F57A2A,temporäre Stabilisierung entfernt,,D865C3
+680,DGF99C,Blockbergung aufgelöst,Blockauflösung| Blockbergung ausgeräumt,D865C3
+681,C6C3CF,frühere Restaurierungsmaterialien entfernt,,D865C3
+682,CA59C2,Klebungen entfernt,,C6C3CF
+683,B2642A,Oberflächenbeschichtungen entfernt,,C6C3CF
+684,FGBB54,Ergänzungsmaterialien entfernt,,C6C3CF
+685,C364G1,Konservierungs- und Restaurierungsmaterialien,,CFGDA3
+686,C421BF,Lösungsmittel,Lösemittel|Reinigungsmittel,C364G1
+687,G34563,Siedegrenzbenzin,Reinigungsbenzin| Waschbenzin| Terpentinersatz| Leichtbenzin,C421BF
+688,A32B47,Shellsol A,,G34563
+689,A7B4F9,Shellsol T,,G34563
+690,DFD1B7,Wasser,,C421BF
+691,B6C1A7,Destilliertes Wasser,,DFD1B7
+692,BBF7BG,Demineralisiertes Wasser ,Deionisiertes Wasser| vollentsalztes Wasser,DFD1B7
+693,D72F3A,Aceton,,C421BF
+694,BBA28A,Ethanol,Spiritus| Ethylalkohol| Äthanol| Alkohol,C421BF
+695,B77A8F,Ethylacetat,Essigsäureethylester| Ethansäureethylester| Essigester,C421BF
+696,D627B2,Toloul,Methylbenzol,C421BF
+697,GGD87G,Coloradol,,C421BF
+698,AFC696,2-Butanon,MEK| Methyl Ethyl Keton| Butanon,C421BF
+699,G46243,Propylacetat,Essigsäurepropylester,C421BF
+700,D347D6,Terpentinöl,Balsamterpentinöl,C421BF
+701,BDG3D5,Xylol,,C421BF
+702,F87124,Komplexbildner,Chelatbildner,C364G1
+703,D9F9D8,Ethylendiamintetraessigsäure,ETDA,F87124
+704,CC2F8A,Titriplex III,,D9F9D8
+705,F49B77,Thioharnstoff,,F87124
+706,ACFF37,Korrosionsinhibitor,,C364G1
+707,B6B615,Benzotriazol,BTA,ACFF37
+708,BADDA1,Tannin,,ACFF37
+709,A75619,Natriumnitrit,,ACFF37
+710,F845F7,Diethanolamin,,ACFF37
+711,B3FCA1,Reduktionsmittel,,C364G1
+712,D4A6D1,Natriumborhydrid,NaBH4,B3FCA1
+713,FCA8C9,Natriumthiosulfat,,B3FCA1
+714,CB3941,Natriumdithionit,,B3FCA1
+715,B614CD,Natriumsulfit,,B3FCA1
+716,A7C8CB,Plasma,,B3FCA1
+717,BB7D84,Stickstoffplasma,,A7C8CB
+718,C4F616,Argonplasma,,A7C8CB
+719,CD75GD,Methanplasma,,A7C8CB
+720,CC687C,Sauerstoffplasma,,A7C8CB
+721,A2B746,Base,,C364G1
+722,AA8A54,Thiosulfat,,A2B746
+723,A5D92A,Ammoniak,NH3,A2B746
+724,GG3G4B,Natriumhydroxid,NaOH| Ätznatron| Natronlauge,A2B746
+725,CB2D46,Natriumcarbonat,Na2CO3| Soda| Waschsoda,A2B746
+726,FGF575,Säure,,C364G1
+727,F54686,Ascorbinsäure,,FGF575
+728,D3A484,Oxalsäure,C2H2O4| Kleesäure| Ethandidicarbonsäure,FGF575
+729,G7BADF,Thioglykolsäure,,FGF575
+730,B7395G,Schwefelsäure,H2SO4,FGF575
+731,GA33BC,Salzsäure,HCl,FGF575
+732,AA69FB,Ameisensäure,,FGF575
+733,GBC8AC,Zitronensäure,,FGF575
+734,B7B8B6,[Adhäsivstoff],Klebemittel|Festigungsmittel| Bindemittel,C364G1
+735,A1D125,synthetisches Polymer,Kunststoff| synthetisches Harz,B7B8B6
+736,CD13GA,Cyclododecan,,A1D125
+737,AF31AG,Epoxidharz,,A1D125
+738,D2D671,Araldite 2020,Araldit 20/20,AF31AG
+739,A57386,Araldit BY 158,,AF31AG
+740,DAA17A,RenPaste™ SV/HV 427,Araldit SV 426,AF31AG
+741,D5F7BC,Araldit AY 103,,AF31AG
+742,D8B3D6,Araldit XB 260,,AF31AG
+743,C3G438,UHU Plus Schnellfest,,AF31AG
+744,G12F98,UHU Plus Endfest 300,,AF31AG
+745,D38147,Hxtal NYL-1,,AF31AG
+746,BB9249,EPO-TEK 301,,AF31AG
+747,F5G8DB,Ebalta AH 100,AH 100,AF31AG
+748,A99485,Biresin LS/LM,,AF31AG
+749,GFD582,Acrylharz,Polyacrylat| Acrylpolymere,A1D125
+750,A14455,Paraloid B72,Acryloid B72| Paraloid B-72,GFD582
+751,AFF6GA,Paraloid B44,,GFD582
+752,B8ABD9,Paraloid B48N,,GFD582
+753,B15G98,Kallocryl,,GFD582
+754,G23A9A,Technovit 5071,,GFD582
+755,A64281,Technovit 2000 LC,,GFD582
+756,C77887,Acrystal,,GFD582
+757,B69C57,Acrylic One,,GFD582
+758,CG2863,Ebacryl,,GFD582
+759,C4A859,Plastogen G,,GFD582
+760,C622FG,Plastogen EP,,GFD582
+761,GBA321,Plexigum,,GFD582
+762,A1C48C,Lascaux 498 HY,,GFD582
+763,D5B73B,Plexisol B 597,,GFD582
+764,D9F783,Cyanacrylat,Sekundenkleber| Cyanoacrylat,GFD582
+765,F584FC,Loctite,,D9F783
+766,B572B5,Polyvinylbutyral,PVB,A1D125
+767,A974A4,Mowital B30H,,B572B5
+768,F97896,Mowital B60H,,B572B5
+769,DF5773,Polyvinylacetat,PVAC| PVA,A1D125
+770,A447D9,Mowilith 50,,DF5773
+771,F16511,Mowilith D025,,DF5773
+772,AF8F61,Mowilith DV,,DF5773
+773,A42BD6,Ponal Classic,,DF5773
+774,C838C1,Polyvinylalkohol,PVAL,A1D125
+775,D41661,Cellulosederivat,,A1D125
+776,A44D5F,Celluloseether,,D41661
+777,DD4B75,Klucel® G,,A44D5F
+778,F84988,Methocel A4C,,A44D5F
+779,A9A929,Celluloseester,,D41661
+780,GC7998,Cellulosenitrat,,A9A929
+781,FD8AG2,Pantarol® Metallschutz Nr. 100,,GC7998
+782,C65F47,Mecosan L-TR,,GC7998
+783,AFC5B7,Mecosan S,,GC7998
+784,GC6999,Zaponlack,,GC7998
+785,A5D2D1,Archäocoll 2000 N,,GC7998
+786,F89522,Polyethylenglycol,PEG,A1D125
+787,DF633G,Melamin-Formaldehydharz,Melaminharz,A1D125
+788,BGACD3,Arigal C,,DF633G
+789,D2F2D5,Lyfix DML,,DF633G
+790,FF4767,Lyofix CHN,,DF633G
+791,C4D6G3,Kauramin® Tränkharz 800,Kauramin CE5549,DF633G
+792,BFB162,Kauramin CE 5549,,DF633G
+793,B6CAB5,Kauramin® Tränkharz 801,,DF633G
+794,F8A93F,Polyesterharz,,A1D125
+795,DAC425,Akemi Marmorkitt 1000,,F8A93F
+796,D39264,Palatal® P 4-01,,F8A93F
+797,A3G356,Polyurethan,PU| PUR,A1D125
+798,AG2965,natürliches Polymer,Naturharz,B7B8B6
+799,C176FC,Schellack,,AG2965
+800,GD86C1,Proteinleim,,C176FC
+801,FA91B1,Glutinleim,Kollagen| Tierleim,GD86C1
+802,F5BDAB,Kaseinleim,Casein,GD86C1
+803,BA71DA,Stärkeleim,Stärkeklebstoff,C176FC
+804,C4AG61,Cellulose,,C176FC
+805,C143C4,Dextrinleim,Dextrin,C176FC
+806,G379BF,Gummi arabicum,,C176FC
+807,GC7994,Kanadabalsam,Canadabalsam,C176FC
+808,D769C3,Dammarharz,,C176FC
+809,B2F4F2,Mastix,,C176FC
+810,FBFFF5,[Abform- und Ergänzungsmaterial],Abformmaterial| Ergänzungsmaterial,C364G1
+811,A44BG6,Silikonkautschuk,,FBFFF5
+812,DA841D,additionsvernetzender Silikonkautschuk,,A44BG6
+813,C76568,Smooth On Rebound 25,,DA841D
+814,AF6D7D,Smooth On Mold Star 30,,DA841D
+815,GCDG5D,Nedform Silikon Addition Transparent 25,,DA841D
+816,C5G53A,Dentalsilikon,,DA841D
+817,GD9CA3,kondensationsvernetzender Silikonkautschuk,,A44BG6
+818,A6CA1C,Elastosil M 4503,,GD9CA3
+819,DB5G7D,Elastosil M4514,,GD9CA3
+820,C9C7C7,Elastosil M3500,,GD9CA3
+821,A8GFCC,Bluesil RTV 3325,Rhodorsil RTV 3325,GD9CA3
+822,AC1C85,Silikon Kondensation 20 A+B,Nedsil 20 TLV ,GD9CA3
+823,D7A4BC,Fett,,FBFFF5
+824,D81175,Vaseline,,D7A4BC
+825,AF1328,Stearin,,D7A4BC
+826,DG8FG3,Modelliermasse,,FBFFF5
+827,CB4G84,Wachs,,DG8FG3
+828,C9AFG9,Mikrokristallines Wachs,,CB4G84
+829,F777B3,Bienenwachs,,CB4G84
+830,F6344G,Cosmoloid H80,,C9AFG9
+831,A8245D,Ton <Restaurierungsmaterial>,,DG8FG3
+832,A2B583,Plastilin,,DG8FG3
+833,GD5FG6,Gips (Restaurierungsmaterial),,DG8FG3
+834,CD784B,Alabaster Modellgips,,GD5FG6
+835,C35AG4,Exaduro Gips,⍺-Gips,GD5FG6
+836,A3D23D,Moltofill,,GD5FG6
+837,D24653,Keramiplast®,,GD5FG6
+838,D2G12A,Naturkautschuk,Latex| Gummi elasticum,FBFFF5
+839,DFDG2A,Givul MR,,D2G12A
+840,C97B35,Revultex,,D2G12A
+841,BGGCA4,Verstärkungsfaser,,C364G1
+842,F61BGA,Glasfasergewebe,Glasfaser,BGGCA4
+843,A8272G,Japanpapier,,BGGCA4
+844,CD477D,Kohlefaser,Carbonfaser|Kohlenstofffaser,BGGCA4
+845,FGBB8G,Naturseide,,BGGCA4
+846,GF1639,Goldschlägerhaut,,BGGCA4
+847,BB78D2,Füllstoff,,C364G1
+848,B9D357,Hohlglaskügelchen,Mikro-Hohlglaskügelchen,BB78D2
+849,FC6F82,Graphit,,BB78D2
+850,C1BBFB,Metallpulver,,BB78D2
+851,BFB3B9,Talkum,,BB78D2
+852,DA86F8,pyrogene Kieselsäure,Pyrogenes Siliziumdioxid| Aerosil| amorphe Kieselsäure,BB78D2
+853,GGFD3F,Aerosil,,DA86F8
+854,D38D51,HDK,,DA86F8
+855,A17G33,Holzmehl,,BB78D2
+856,G2G253,Kreide,,BB78D2
+857,CCCC7G,Öl,,C364G1
+858,G44C1A,Leinöl,,CCCC7G
+859,A28B4D,Auro Naturharzölimpregniergrund Nr. 121,Auro Öl| Holzöl,CCCC7G
+860,F3DB41,Auro Hartöl Nr. 126,Holzöl,CCCC7G
+861,AFD671,Farbstoff,farbgebendes Material,C364G1
+862,F64B9C,Pigment,,AFD671
+863,G5733B,Dispersionsfarbe,,AFD671
+864,C632FD,Acrylfarbe,,G5733B
+865,C9GD44,Vollton-/Abtönfarbe,,G5733B
+866,G5G1DC,Ölfarbe,,AFD671
+867,CFD9GG,wasservermalbare Ölfarbe,wasserlösliche Ölfarbe,G5G1DC
+868,D733D1,terpentinvermalbare Ölfarbe,terpentinlösliche Ölfarbe,G5G1DC
+869,F49579,Blattgold,,AFD671
+870,C1G6C8,Blattsilber,,AFD671
+871,DBAD15,Schlagmetall,,AFD671
+872,ADD53A,Strahlmittel,Strahlgut| Feinstrahlmittel,C364G1
+873,DF9GCF,Edelkorund (Strahlmittel),,ADD53A
+874,FGB66B,Glasperlen (Strahlmittel),,ADD53A
+875,B71F12,Walnussschalenganulat  (Strahlmittel),,ADD53A
+876,D8C292,Kunststoffgranulat  (Strahlmittel),,ADD53A
+877,D9G356,[Stütz- und Verpackungsmaterial],,C364G1
+878,AB778F,Draht (Restaurierungsmaterial),,D9G356
+879,DD3858,Acrylglas,Plexiglas,D9G356
+880,CBBF13,Styrodur,extrudiertes Polystyrol ,D9G356
+881,CCB66C,Styropor,,D9G356
+882,BB8D78,Polycarbonat,,D9G356
+883,A7824C,Makrolon,,BB8D78
+884,F91427,Polyethylen-Schaum,,D9G356
+885,GA1687,Ethafoam,,F91427
+886,A93F6C,Plastazote,,F91427
+887,A33F4B,Seidenpapier,,D9G356
+888,DAG754,Kartonage,,D9G356
+889,F432G4,Tyvek,,D9G356
+890,F8ADGD,Folie,,D9G356
+891,F67D14,Aluminiumverbundfolie,,F8ADGD
+892,G2DA3A,Aluminiumfolie,,F8ADGD
+893,F8G977,Zinnfolie,,F8ADGD
+894,B6F5BG,PE-Folie,,F8ADGD
+895,GDB246,Adsorbens,Adsorptionsmittel,D9G356
+896,C38B35,Trockenmittel,,GDB246
+897,A8B27G,Silicagel,,C38B35
+898,B33968,Molekularsieb,Molsieb,C38B35
+899,F443FD,Schadstoffabsorber,,GDB246
+900,C1DG79,Aktivkohlegewebe,Kohlevlies,F443FD
+901,BFCF37,RP Sauerstoffabsorber,,F443FD
+902,D4FC62,RP-K Sauerstoffabsober,,BFCF37
+903,BG5FG6,RP-A Sauerstoffabsober,,BFCF37
+904,C93638,"Konservierungs- und Restaurierungswerkzeuge
 ","Konservierungs- und Restaurierungsequipment
 ",CFGDA3
-896,GF9C49,technische Geräte,,C93638
-897,G487C2,Feinstrahlgerät,Mikrostrahlgerät| Sandstrahlgerät,GF9C49
-898,D8G747,Mikromotor,,GF9C49
-899,C4C6B6,Schleifkörper,,GF9C49
-900,ABF57G,Diamantschleifkörper,,C4C6B6
-901,A97F31,Gummischleifkörper,Gummipolierer,C4C6B6
-902,CDF423,Metallfräser,,C4C6B6
-903,A22C84,Korundschleifkörper,,C4C6B6
-904,C5A318,Ultraschallgerät,,GF9C49
-905,C871CB,Ultraschallfeinmeißel,,GF9C49
-906,BBB987,Absauganlage,,GF9C49
-907,GF3586,Druckluft,,GF9C49
-908,C2112G,Gefriertrocknungsanlage,,GF9C49
-909,DAC482,Lötvorrichtung,,GF9C49
-910,D7GGGG,Wärmeschrank,Wärmekammer,GF9C49
-911,F8323G,industrielle Mikrowellenkammer,Mikrowelle,GF9C49
-912,C99F9G,Plasmaanlage,,GF9C49
-913,A4G4G1,Heißluftföhn,,GF9C49
-914,C9G1B6,Airbrush-System,,GF9C49
-915,FG9C55,Exsikkator,,GF9C49
-916,FA9542,Schmelzofen,,GF9C49
-917,D941BB,manuelle Werkzeuge,,C93638
-918,CC2BBB,Pinsel,,D941BB
-919,C4569A,Bürste,,D941BB
-920,CG825A,Wattestäbchen,,D941BB
-921,D84847,Wattepads,,D941BB
-922,D11BD4,Gaze,,D941BB
-923,D1A63D,Putzholz,,D941BB
-924,F91CBB,Radiergummi,,D941BB
-925,A7B5AA,Groom/Stick®,,D941BB
-926,B28GC7,Zellstoff,,D941BB
-927,AA4F93,Textil,,D941BB
-928,A341F9,Schwamm,,D941BB
-929,F71C33,Skalpell,,D941BB
-930,D1C67A,Metallschaber,Dreikantschaber,D941BB
-931,ACB46G,Stachelschweinborste,,D941BB
-932,F19194,Nadel,,D941BB
-933,F18C56,Holzschaber,,D941BB
-934,G33846,Acrylglasschaber,Plexiglasschaber,D941BB
-935,A48485,Draht,,D941BB
-936,BA264C,Omega-Häkchen,,A48485
-937,F85978,Bindedraht,,A48485
-938,C3A182,Nachbildung für wissenschaftliche Zwecke,Nachbilden|Kopieren,CFGDA3
-939,G79CAC,[Vorgehensweise],,C3A182
-940,DAG2A8,Abformung,,G79CAC
-941,G52378,analoge Abformung,,DAG2A8
-942,A2G7B9,Formbau,,G52378
-943,D51B5G,Isolierung,Isolieren| Absperren,A2G7B9
-944,C1218G,Abformung (Methode),Abformen,A2G7B9
-945,CC67B2,Stützkapselbau,,A2G7B9
-946,FFA16B,[Formtyp],[Formart],G52378
-947,G967G1,Spiegelform,,FFA16B
-948,DC3F7A,Quetschform,,FFA16B
-949,ADCC8A,Laminierform,,FFA16B
-950,B1DB9G,Gussform,,FFA16B
-951,C369CB,Steiggussform,,FFA16B
-952,A15D7G,Schwenkform,,FFA16B
-953,A2GC16,Galvanoform,,FFA16B
-954,FBGFC2,[Formaufbau],,G52378
-955,F7G7CB,Einteilige Form,,FBGFC2
-956,B2D9C9,Mehrteilige Form,,FBGFC2
-957,GC14B8,3D-Digitalisierung,3D-Scan (Abformmethode),DAG2A8
-958,F8F7CF,Kopieherstellung,,G79CAC
-959,D9F7AC,Formausguss,,F8F7CF
-960,BAB7B1,Galvanisieren,,F8F7CF
-961,D772G6,3D-Druckverfahren,3D-Printing| dreidimensionales Drucken,F8F7CF
-962,FA2332,Rekonstruktion (Methode),,G79CAC
-963,G6282F,Rückformung,,FA2332
-964,BDCBC3,Ergänzung (an Kopie),,FA2332
-965,G59852,Reproduktion (Methode),,G79CAC
-966,BD7FF8,Modellanfertigung,,G79CAC
-967,F1F372,Kolorierung,Kolorieren|Färben,G79CAC
-968,C11192,[Nachbildungsergebnisse],,C3A182
-969,A7FC45,Kopie ,,C11192
-970,B689B6,Kunstharzkopie,,A7FC45
-971,D2GGAC,Gipskopie,,A7FC45
-972,D9CC3C,Galvanoplastik,,A7FC45
-973,D532GF,Rekonstruktion (Objekt),,C11192
-974,C5GA26,Reproduktion (Objekt),,C11192
-975,F9549F,Modell,,C11192
-976,DAB4B7,Handlungsempfehlung,,top
-977,D1CFD5,Lagerungsbedingungen,,DAB4B7
-978,D949G6,Handhabung,Händelbarkeit,DAB4B7
-979,BGG5A6,Transportbedingungen,,DAB4B7
-980,D6A11G,Ausstellungsparameter,,DAB4B7
-981,CD5C3F,Gesundheitsschutz,,DAB4B7
-982,C8CG15,Dokumentation,,top
-983,D3AF3A,Zustandsdokumentation,Zustandsbericht,C8CG15
-984,CB7747,Bildgebende Dokumentation,,D3AF3A
-985,FD2B2B,Röntgenbild,,CB7747
-986,C33D85,Zustandsfoto,,CB7747
-987,F58F6D,3D-Scan,,CB7747
-988,D9A6FA,Zustandskartierung,Schadenskartierung,CB7747
-989,D7D443,Zustandsbericht ,Zustandsreport| schriftliche Dokumentation,D3AF3A
-990,A8D3G1,Maßnahmenbericht,Restaurierungsbericht|Restaurierungsprotokoll|Maßnahmendokumentation,C8CG15
-991,G76B7G,Technologische Auswertung,Interpretation,C8CG15
-992,,,,
+905,GF9C49,technische Geräte,,C93638
+906,G487C2,Feinstrahlgerät,Mikrostrahlgerät| Sandstrahlgerät,GF9C49
+907,D8G747,Mikromotor,,GF9C49
+908,C4C6B6,Schleifkörper,,GF9C49
+909,ABF57G,Diamantschleifkörper,,C4C6B6
+910,A97F31,Gummischleifkörper,Gummipolierer,C4C6B6
+911,CDF423,Metallfräser,,C4C6B6
+912,A22C84,Korundschleifkörper,,C4C6B6
+913,C5A318,Ultraschallgerät,,GF9C49
+914,C871CB,Ultraschallfeinmeißel,,GF9C49
+915,BBB987,Absauganlage,,GF9C49
+916,GF3586,Druckluft,,GF9C49
+917,C2112G,Gefriertrocknungsanlage,,GF9C49
+918,DAC482,Lötvorrichtung,,GF9C49
+919,D7GGGG,Wärmeschrank,Wärmekammer,GF9C49
+920,F8323G,industrielle Mikrowellenkammer,Mikrowelle,GF9C49
+921,C99F9G,Plasmaanlage,,GF9C49
+922,A4G4G1,Heißluftföhn,,GF9C49
+923,C9G1B6,Airbrush-System,,GF9C49
+924,FG9C55,Exsikkator,,GF9C49
+925,FA9542,Schmelzofen,,GF9C49
+926,D941BB,manuelle Werkzeuge,,C93638
+927,CC2BBB,Pinsel,,D941BB
+928,C4569A,Bürste,,D941BB
+929,FC9868,Messingbürste,,C4569A
+930,B9272C,Stahldrahtbürste,Stahlbürstchen| Stahldrahtbürstchen,C4569A
+931,CG825A,Wattestäbchen,,D941BB
+932,D84847,Wattepads,,D941BB
+933,D11BD4,Gaze,,D941BB
+934,D1A63D,Putzholz,,D941BB
+935,F91CBB,Radiergummi,,D941BB
+936,A7B5AA,Groom/Stick®,,D941BB
+937,B28GC7,Zellstoff,,D941BB
+938,AA4F93,Textil,,D941BB
+939,A341F9,Schwamm,,D941BB
+940,F71C33,Skalpell,,D941BB
+941,D1C67A,Metallschaber,Dreikantschaber,D941BB
+942,ACB46G,Stachelschweinborste,,D941BB
+943,F19194,Nadel,,D941BB
+944,F18C56,Holzschaber,,D941BB
+945,G33846,Acrylglasschaber,Plexiglasschaber,D941BB
+946,C85F3B,Kunststoffhammer,,D941BB
+947,CA9A7F,Acrylglaspunzen,Plexiglaspunzen,D941BB
+948,A54C7A,Silberputztuch,,D941BB
+949,A48485,Draht (Werkzeug),,D941BB
+950,BA264C,Omega-Häkchen,,A48485
+951,F85978,Bindedraht,,A48485
+952,C3A182,Nachbildung für wissenschaftliche Zwecke,Nachbilden|Kopieren,CFGDA3
+953,G79CAC,[Vorgehensweise],,C3A182
+954,DAG2A8,Abformung,,G79CAC
+955,G52378,analoge Abformung,,DAG2A8
+956,A2G7B9,Formbau,,G52378
+957,D51B5G,Isolierung,Isolieren| Absperren,A2G7B9
+958,C1218G,Abformung (Methode),Abformen,A2G7B9
+959,CC67B2,Stützkapselbau,,A2G7B9
+960,FFA16B,[Formtyp],[Formart],G52378
+961,G967G1,Spiegelform,,FFA16B
+962,DC3F7A,Quetschform,,FFA16B
+963,ADCC8A,Laminierform,,FFA16B
+964,B1DB9G,Gussform,,FFA16B
+965,C369CB,Steiggussform,,FFA16B
+966,A15D7G,Schwenkform,,FFA16B
+967,A2GC16,Galvanoform,,FFA16B
+968,FBGFC2,[Formaufbau],,G52378
+969,F7G7CB,Einteilige Form,,FBGFC2
+970,B2D9C9,Mehrteilige Form,,FBGFC2
+971,GC14B8,3D-Digitalisierung,3D-Scan (Abformmethode),DAG2A8
+972,F8F7CF,Kopieherstellung,,G79CAC
+973,D9F7AC,Formausguss,,F8F7CF
+974,BAB7B1,Galvanisieren,,F8F7CF
+975,D772G6,3D-Druckverfahren,3D-Printing| dreidimensionales Drucken,F8F7CF
+976,FA2332,Rekonstruktion (Methode),,G79CAC
+977,G6282F,Rückformung,,FA2332
+978,BDCBC3,Ergänzung (an Kopie),,FA2332
+979,G59852,Reproduktion (Methode),,G79CAC
+980,BD7FF8,Modellanfertigung,,G79CAC
+981,F1F372,Kolorierung,Kolorieren|Färben,G79CAC
+982,C11192,[Nachbildungsergebnisse],,C3A182
+983,A7FC45,Kopie ,,C11192
+984,B689B6,Kunstharzkopie,,A7FC45
+985,D2GGAC,Gipskopie,,A7FC45
+986,D9CC3C,Galvanoplastik,,A7FC45
+987,D532GF,Rekonstruktion (Objekt),,C11192
+988,C5GA26,Reproduktion (Objekt),,C11192
+989,F9549F,Modell,,C11192
+990,DAB4B7,Handlungsempfehlung,,top
+991,D1CFD5,Lagerungsbedingungen,,DAB4B7
+992,D949G6,Handhabung,Händelbarkeit,DAB4B7
+993,BGG5A6,Transportbedingungen,,DAB4B7
+994,D6A11G,Ausstellungsparameter,,DAB4B7
+995,CD5C3F,Gesundheitsschutz,,DAB4B7
+996,C8CG15,Dokumentation,,top
+997,D3AF3A,Zustandsdokumentation,Zustandsbericht,C8CG15
+998,CB7747,Bildgebende Dokumentation,,D3AF3A
+999,FD2B2B,Röntgenbild,,CB7747
+1000,C33D85,Zustandsfoto,,CB7747
+1001,F58F6D,3D-Scan,,CB7747
+1002,D9A6FA,Zustandskartierung,Schadenskartierung,CB7747
+1003,BGC991,Zeichnung,,CB7747
+1004,D7D443,Zustandsbericht ,Zustandsreport| schriftliche Dokumentation,D3AF3A
+1005,A8D3G1,Maßnahmenbericht,Restaurierungsbericht|Restaurierungsprotokoll|Maßnahmendokumentation,C8CG15
+1006,G76B7G,Technologische Auswertung,Interpretation,C8CG15
+1007,,,,
